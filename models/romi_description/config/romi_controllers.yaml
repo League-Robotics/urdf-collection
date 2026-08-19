@@ -1,0 +1,57 @@
+# ros2_control configuration for the Romi.
+# Used by urdf/romi_ros2_control.urdf. Not used by urdf/romi.urdf.
+controller_manager:
+  ros__parameters:
+    update_rate: 100  # Hz
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    diff_drive_controller:
+      type: diff_drive_controller/DiffDriveController
+
+diff_drive_controller:
+  ros__parameters:
+    left_wheel_names:  ["left_wheel_joint"]
+    right_wheel_names: ["right_wheel_joint"]
+
+    wheel_separation: 0.141   # WPILib Romi trackwidth, 141 mm
+    wheel_radius: 0.035       # 70 mm wheels
+
+    # Bump these if sim odometry drifts from ground truth; on real hardware
+    # they are the knob you turn after a straight-line / rotation calibration.
+    wheel_separation_multiplier: 1.0
+    left_wheel_radius_multiplier: 1.0
+    right_wheel_radius_multiplier: 1.0
+
+    publish_rate: 50.0
+    odom_frame_id: odom
+    base_frame_id: base_footprint
+    enable_odom_tf: true
+
+    # Encoder resolution is 1440 counts per wheel revolution. The covariances
+    # below are a plausible starting point, not measured values.
+    pose_covariance_diagonal:  [0.001, 0.001, 0.0, 0.0, 0.0, 0.01]
+    twist_covariance_diagonal: [0.001, 0.0,   0.0, 0.0, 0.0, 0.01]
+
+    open_loop: false
+    position_feedback: true
+
+    linear:
+      x:
+        # 15.708 rad/s * 0.035 m = 0.55 m/s at the wheel, no load
+        max_velocity: 0.55
+        min_velocity: -0.55
+        max_acceleration: 1.0
+        has_velocity_limits: true
+        has_acceleration_limits: true
+        has_jerk_limits: false
+    angular:
+      z:
+        # 2 * 0.55 / 0.141 = 7.8 rad/s in theory; 6.0 is closer to reality
+        max_velocity: 6.0
+        min_velocity: -6.0
+        max_acceleration: 8.0
+        has_velocity_limits: true
+        has_acceleration_limits: true
+        has_jerk_limits: false

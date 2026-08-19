@@ -1,0 +1,19 @@
+# colcon
+build/
+install/
+log/
+
+# fetched upstream descriptions — pulled by ./fetch_models.sh, never committed
+models/*
+!models/romi_description/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+
+# editors / os
+.vscode/
+.idea/
+.DS_Store
+*.swp

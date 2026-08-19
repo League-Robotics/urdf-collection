@@ -1,0 +1,34 @@
+name: check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  urdf-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      # urdf_check.py is stdlib-only by design, so no install step.
+      - name: Validate authored descriptions
+        run: python3 tools/urdf_check.py --tree models/romi_description/
+
+      - name: Fetch mesh-free upstream descriptions
+        run: ./fetch_models.sh --light
+
+      # Upstream models are expected to produce warnings; the step below only
+      # fails on hard errors (bad XML, broken trees, missing meshes).
+      - name: Validate fetched descriptions
+        run: python3 tools/urdf_check.py models/
+
+  shellcheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y shellcheck
+      - run: shellcheck -S warning fetch_models.sh docker/entrypoint.sh
