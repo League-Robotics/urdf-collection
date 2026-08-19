@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.11">
+  <model name="frc_arena_2013">
+    <static>true</static>
+    <link name="link">
+      <pose>0 0 0 1.5707959999999999 0 0</pose>
+      <collision name="collision">
+        <geometry>
+          <mesh>
+            <uri>model://frc_arena_2013/meshes/collision.stl</uri>
+            <scale>0.025399999999999999 0.025399999999999999 0.025399999999999999</scale>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://frc_arena_2013/meshes/visual.stl</uri>
+            <scale>0.025399999999999999 0.025399999999999999 0.025399999999999999</scale>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

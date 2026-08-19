@@ -61,7 +61,8 @@ class Report:
         return not self.errors
 
 
-def resolve_mesh(uri: str, urdf_path: str, package_roots: dict[str, str]) -> str | None:
+def resolve_mesh(uri: str, urdf_path: str, package_roots: dict[str, str],
+                 model_roots: list[str] | None = None) -> str | None:
     """Best-effort resolution of a mesh URI to a filesystem path."""
     if uri.startswith("package://"):
         rest = uri[len("package://"):]
@@ -69,10 +70,43 @@ def resolve_mesh(uri: str, urdf_path: str, package_roots: dict[str, str]) -> str
         root = package_roots.get(pkg)
         return os.path.join(root, tail) if root else None
     if uri.startswith("model://"):
-        return None  # gz resource path, cannot resolve statically
+        # Resolvable whenever we can see the model root the way Gazebo would,
+        # i.e. the directory that GZ_SIM_RESOURCE_PATH would point at.
+        rest = uri[len("model://"):]
+        model, _, tail = rest.partition("/")
+        for root in (model_roots or []):
+            cand = os.path.join(root, model, tail)
+            if os.path.exists(cand):
+                return cand
+        return None
     if uri.startswith("file://"):
         return uri[len("file://"):]
     return os.path.join(os.path.dirname(urdf_path), uri)
+
+
+def find_model_roots(start: str) -> list[str]:
+    """Directories that behave like a Gazebo model database — a directory whose
+    children are model directories containing model.config. GZ_SIM_RESOURCE_PATH
+    is honoured first, exactly as Gazebo itself would."""
+    roots: list[str] = []
+    for p in os.environ.get("GZ_SIM_RESOURCE_PATH", "").split(os.pathsep):
+        if p and os.path.isdir(p):
+            roots.append(p)
+    d = os.path.abspath(start)
+    if os.path.isfile(d):
+        d = os.path.dirname(d)
+    for _ in range(6):
+        if not d or d == "/":
+            break
+        try:
+            entries = [e for e in os.scandir(d) if e.is_dir()]
+        except OSError:
+            break
+        if any(os.path.isfile(os.path.join(e.path, "model.config")) for e in entries):
+            if d not in roots:
+                roots.append(d)
+        d = os.path.dirname(d)
+    return roots
 
 
 def find_package_roots(start: str) -> dict[str, str]:
@@ -98,6 +132,63 @@ def find_package_roots(start: str) -> dict[str, str]:
                 if name and name not in roots:
                     roots[name] = dirpath
     return roots
+
+
+def check_meshes(uris, rep: Report, path: str, package_roots: dict[str, str],
+                 model_roots: list[str] | None) -> None:
+    missing, unresolvable = [], []
+    for uri in uris:
+        uri = (uri or "").strip()
+        if not uri:
+            continue
+        resolved = resolve_mesh(uri, path, package_roots, model_roots)
+        if resolved is None:
+            unresolvable.append(uri)
+        elif not os.path.exists(resolved):
+            missing.append(uri)
+    for m in sorted(set(missing))[:10]:
+        rep.error(f"mesh not found: {m}")
+    if len(set(missing)) > 10:
+        rep.error(f"... and {len(set(missing)) - 10} more missing meshes")
+    if unresolvable:
+        rep.warn(f"{len(unresolvable)} mesh URI(s) could not be resolved; set "
+                 f"GZ_SIM_RESOURCE_PATH to the directory holding the models")
+
+
+def check_sdf(root, rep: Report, path: str, model_roots: list[str] | None) -> bool:
+    """SDF is checked far more lightly than URDF: sdformat already rejects the
+    structural mistakes this tool exists to catch in hand-written URDF. What is
+    worth checking is that the meshes a model points at are actually shipped
+    with it, which is the failure mode of a relocated model."""
+    models = root.findall("model")
+    if not models:
+        rep.warn("no <model> element")
+    for model in models:
+        links = model.findall("link")
+        joints = model.findall("joint")
+        rep.note(f"model '{model.get('name')}': "
+                 f"{len(links)} links, {len(joints)} joints "
+                 f"(sdf {root.get('version', '?')})")
+        for link in links:
+            if link.find("inertial") is None and (
+                    link.find("collision") is not None or link.find("visual") is not None):
+                rep.warn(f"link '{link.get('name')}' has geometry but no <inertial>")
+
+    # Only <uri> inside a <mesh>. SDF also puts <uri> under <material><script>,
+    # where it names a Gazebo Classic material script rather than a file that
+    # has to exist here.
+    check_meshes((u.text for m in root.iter("mesh") for u in m.iter("uri")),
+                 rep, path, {}, model_roots)
+
+    text = ET.tostring(root, encoding="unicode")
+    if "libgazebo_ros" in text:
+        rep.note("uses Gazebo Classic plugins (libgazebo_ros*) - end of life, "
+                 "needs porting for Gazebo Sim")
+    if "gz-sim-" in text or "gz::sim" in text:
+        rep.note("uses Gazebo Sim (gz-sim) plugins")
+    if "ignition-gazebo" in text or "ignition::gazebo" in text:
+        rep.note("uses Ignition-era plugin names; rename to gz-* for Harmonic+")
+    return rep.print()
 
 
 def check_inertia(link, rep: Report):
@@ -146,8 +237,10 @@ def check_inertia(link, rep: Report):
                  f"(max I={max(ixx, iyy, izz):.3g}, m={mass})")
 
 
-def check_file(path: str, show_tree: bool, package_roots: dict[str, str]) -> bool:
-    rep = Report(path)
+def check_file(path: str, show_tree: bool, package_roots: dict[str, str],
+               model_roots: list[str] | None = None,
+               display_path: str | None = None) -> bool:
+    rep = Report(display_path or path)
 
     try:
         tree = ET.parse(path)
@@ -156,8 +249,10 @@ def check_file(path: str, show_tree: bool, package_roots: dict[str, str]) -> boo
         return rep.print()
 
     root = tree.getroot()
+    if root.tag == "sdf":
+        return check_sdf(root, rep, path, model_roots)
     if root.tag != "robot":
-        rep.error(f"root element is <{root.tag}>, expected <robot>")
+        rep.error(f"root element is <{root.tag}>, expected <robot> or <sdf>")
         return rep.print()
 
     links = root.findall("link")
@@ -229,22 +324,8 @@ def check_file(path: str, show_tree: bool, package_roots: dict[str, str]) -> boo
         rep.note(f"total mass: {total_mass:.3f} kg")
 
     # ---- meshes ----
-    missing, unresolvable = [], 0
-    for mesh in root.iter("mesh"):
-        uri = mesh.get("filename", "")
-        resolved = resolve_mesh(uri, path, package_roots)
-        if resolved is None:
-            unresolvable += 1
-        elif not os.path.exists(resolved):
-            missing.append(uri)
-    if missing:
-        for m in sorted(set(missing))[:10]:
-            rep.error(f"mesh not found: {m}")
-        if len(set(missing)) > 10:
-            rep.error(f"... and {len(set(missing)) - 10} more missing meshes")
-    if unresolvable:
-        rep.warn(f"{unresolvable} mesh URI(s) use model:// and cannot be "
-                 f"checked without GZ_SIM_RESOURCE_PATH")
+    check_meshes((m.get("filename", "") for m in root.iter("mesh")),
+                 rep, path, package_roots, model_roots)
 
     # ---- plugin flavour, a common source of silent failure ----
     text = ET.tostring(root, encoding="unicode")
@@ -284,9 +365,9 @@ def gather(paths: list[str]) -> list[str]:
     for p in paths:
         if os.path.isdir(p):
             for dirpath, dirnames, filenames in os.walk(p):
-                dirnames[:] = [d for d in dirnames if d != ".git"]
+                dirnames[:] = [d for d in dirnames if d not in (".git", ".sources")]
                 for f in sorted(filenames):
-                    if f.endswith((".urdf", ".urdf.xacro", ".xacro")):
+                    if f.endswith((".urdf", ".urdf.xacro", ".xacro", ".sdf")):
                         out.append(os.path.join(dirpath, f))
         else:
             out.append(p)
@@ -302,12 +383,13 @@ def main():
 
     files = gather(args.paths)
     if not files:
-        print("no .urdf or .xacro files found")
+        print("no .urdf, .xacro or .sdf files found")
         return 1
 
-    package_roots = find_package_roots(os.path.commonpath(
-        [os.path.abspath(f) for f in files]) if len(files) > 1
-        else os.path.dirname(os.path.abspath(files[0])))
+    common = (os.path.commonpath([os.path.abspath(f) for f in files])
+              if len(files) > 1 else os.path.dirname(os.path.abspath(files[0])))
+    package_roots = find_package_roots(common)
+    model_roots = find_model_roots(common)
 
     have_xacro = shutil.which("xacro") is not None
     ok = True
@@ -330,10 +412,11 @@ def main():
                     ok = False
                     continue
                 tmp_path = tmp.name
-            ok &= check_file(tmp_path if False else tmp_path, args.tree, package_roots)
+            ok &= check_file(tmp_path, args.tree, package_roots,
+                             find_model_roots(f), display_path=f)
             os.unlink(tmp_path)
         else:
-            ok &= check_file(f, args.tree, package_roots)
+            ok &= check_file(f, args.tree, package_roots, find_model_roots(f))
 
     if skipped:
         print(f"\n{skipped} xacro file(s) skipped: `xacro` not on PATH "

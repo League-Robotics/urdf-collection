@@ -1,0 +1,328 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="andino">
+  
+  
+  
+  <material name="yellow">
+    <color rgba="1 0.95 0 1" />
+  </material>
+  <material name="blue">
+    <color rgba="0 0 1 1" />
+  </material>
+  <material name="light_blue">
+    <color rgba="0 0.5 0.8 1" />
+  </material>
+  <material name="black">
+    <color rgba="0 0 0 1" />
+  </material>
+  <material name="white">
+    <color rgba="1 1 1 1" />
+  </material>
+  <material name="red">
+    <color rgba="0.8 0.0 0.0 1.0" />
+  </material>
+  <material name="silver">
+    <color rgba="0.79 0.82 0.93 1" />
+  </material>
+  <material name="dark_grey">
+    <color rgba="0.3 0.3 0.3 1" />
+  </material>
+  
+  
+  
+  
+  
+  <link name="base_footprint" />
+  
+  <joint name="base_footprint_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="base_footprint" />
+    <origin rpy="0 0 0" xyz="0 0 -0.0331" />
+  </joint>
+  <link name="base_link">
+    <inertial>
+      <mass value="0.8" />
+      <inertia ixx="0.0008333333333333335" ixy="0.0" ixz="0.0" iyy="0.004333333333333333" iyz="0.0" izz="0.004833333333333334" />
+      <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 3.141592653589793" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="model://andino/meshes/base_chassis.stl" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <collision>
+      <origin rpy="0.0 0.0 0.0" xyz="-0.02 0.0 0.025" />
+      <geometry>
+        <box size="0.25 0.1 0.05" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="lidar_base_link">
+    <inertial>
+      <mass value="0.8" />
+      <inertia ixx="0.0008333333333333335" ixy="0.0" ixz="0.0" iyy="0.0010029333333333335" iyz="0.0" izz="0.0015029333333333335" />
+      <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 3.141592653589793 0" xyz="0.062067 0 0.08" />
+      <geometry>
+        <mesh filename="model://andino/meshes/lidar_chassis.stl" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <collision>
+      <origin rpy="0.0 0.0 0.0" xyz="-0.02 0.0 0.025" />
+      <geometry>
+        <box size="0.112 0.1 0.05" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="lidar_base_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="lidar_base_link" />
+    <origin rpy="0 0 0" xyz="0 0 0" />
+  </joint>
+  <link name="battery_base_link">
+    <inertial>
+      <mass value="0.8" />
+      <inertia ixx="0.0008108166666666669" ixy="0.0" ixz="0.0" iyy="0.0009371906992666666" iyz="0.0" izz="0.0014597073659333335" />
+      <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 3.141592653589793 0" xyz="0.035 0 0.0815" />
+      <geometry>
+        <mesh filename="model://andino/meshes/battery_chassis.stl" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <collision>
+      <origin rpy="0.0 0.0 0.0" xyz="-0.02 0.0 0.02325" />
+      <geometry>
+        <box size="0.109067 0.1 0.0465" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="battery_base_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="battery_base_link" />
+    <origin rpy="0 0 0" xyz="0 0 0" />
+  </joint>
+  <link name="caster_link">
+    <inertial>
+      <mass value="0.5" />
+      <inertia ixx="5.933333333333333e-05" ixy="0.0" ixz="0.0" iyy="5.933333333333333e-05" iyz="0.0" izz="8.533333333333332e-05" />
+      <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 -0.01" />
+    </inertial>
+    <visual>
+      <origin rpy="3.141592653589793 0 1.5707963267948966" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="model://andino/meshes/caster_wheel.stl" />
+      </geometry>
+      <material name="silver" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 -0.010747" />
+      <geometry>
+        <sphere radius="0.010747" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="caster_base_joint" type="fixed">
+    <origin rpy="0 0 0" xyz="-0.0754 0.0 -0.003" />
+    <parent link="base_link" />
+    <child link="caster_link" />
+    <axis xyz="0 0 1" />
+    <dynamics damping="0.01" friction="0.0" />
+  </joint>
+  <link name="right_wheel">
+    <visual>
+      <origin rpy="1.5707963267948966 0 -3.141592653589793" xyz="0.0 0 0" />
+      <geometry>
+        <mesh filename="model://andino/meshes/wheel.stl" />
+      </geometry>
+      <material name="dark_grey" />
+    </visual>
+    <collision>
+      <origin rpy="1.5707963267948966 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.025" radius="0.0331" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.032" />
+      <inertia ixx="1.0431546666666667e-05" ixy="0" ixz="0" iyy="1.0431546666666667e-05" iyz="0" izz="1.7529759999999997e-05" />
+      <origin rpy="1.5707963267948966 0.0 0.0" xyz="0.0 0.0 0.0" />
+    </inertial>
+  </link>
+  <joint name="right_wheel_joint" type="continuous">
+    <axis rpy="0 0 0" xyz="0 1 0" />
+    <parent link="base_link" />
+    <child link="right_wheel" />
+    <origin rpy="0 0 0" xyz="0.048661 -0.064 0.011253" />
+    <dynamics damping="0.01" friction="0.0" />
+  </joint>
+  <link name="left_wheel">
+    <visual>
+      <origin rpy="1.5707963267948966 0 0.0" xyz="0.0 0 0" />
+      <geometry>
+        <mesh filename="model://andino/meshes/wheel.stl" />
+      </geometry>
+      <material name="dark_grey" />
+    </visual>
+    <collision>
+      <origin rpy="1.5707963267948966 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.025" radius="0.0331" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.032" />
+      <inertia ixx="1.0431546666666667e-05" ixy="0" ixz="0" iyy="1.0431546666666667e-05" iyz="0" izz="1.7529759999999997e-05" />
+      <origin rpy="1.5707963267948966 0.0 0.0" xyz="0.0 0.0 0.0" />
+    </inertial>
+  </link>
+  <joint name="left_wheel_joint" type="continuous">
+    <axis rpy="0 0 0" xyz="0 1 0" />
+    <parent link="base_link" />
+    <child link="left_wheel" />
+    <origin rpy="0 0 0" xyz="0.048661 0.064 0.011253" />
+    <dynamics damping="0.01" friction="0.0" />
+  </joint>
+  <link name="right_motor">
+    <visual>
+      <origin rpy="0.0 0 -3.141592653589793" xyz="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="model://andino/meshes/motor.stl" />
+      </geometry>
+      <material name="light_blue" />
+    </visual>
+    <collision>
+      <origin rpy="1.5707963267948966 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="0.07 0.0225 0.0188" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.1" />
+      <inertia ixx="7.164083333333333e-06" ixy="0.0" ixz="0.0" iyy="4.3778666666666675e-05" iyz="0.0" izz="4.505208333333334e-05" />
+      <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0" />
+    </inertial>
+  </link>
+  <joint name="right_motor_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="right_motor" />
+    <origin rpy="0 3.141592653589793 0" xyz="0.032223 -0.038279 0.011253" />
+    <axis rpy="0 0 0" xyz="0 1 0" />
+  </joint>
+  <link name="left_motor">
+    <visual>
+      <origin rpy="0.0 0 0.0" xyz="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="model://andino/meshes/motor.stl" />
+      </geometry>
+      <material name="light_blue" />
+    </visual>
+    <collision>
+      <origin rpy="1.5707963267948966 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="0.07 0.0225 0.0188" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.1" />
+      <inertia ixx="7.164083333333333e-06" ixy="0.0" ixz="0.0" iyy="4.3778666666666675e-05" iyz="0.0" izz="4.505208333333334e-05" />
+      <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0" />
+    </inertial>
+  </link>
+  <joint name="left_motor_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="left_motor" />
+    <origin rpy="0 -0.0 0" xyz="0.032223 0.038279 0.011253" />
+    <axis rpy="0 0 0" xyz="0 1 0" />
+  </joint>
+  <link name="rplidar_laser_link">
+    <visual>
+      <origin rpy="0 0 3.141592653589793" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="model://andino/meshes/rplidar-a1.stl" />
+      </geometry>
+      <material name="dark_grey" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.01" radius="0.015" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.1" />
+      <inertia ixx="6.458333333333333e-06" ixy="0" ixz="0" iyy="6.458333333333333e-06" iyz="0" izz="1.1249999999999999e-05" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </inertial>
+  </link>
+  <joint name="rplidar_laser_joint" type="fixed">
+    <parent link="lidar_base_link" />
+    <child link="rplidar_laser_link" />
+    <origin rpy="0 0 3.141592653589793" xyz="0.0666 0.0 0.084808" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <link name="camera_link">
+    <visual>
+      <origin rpy="1.5707963267948966 0 -1.5707963267948966" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="model://andino/meshes/camera_mount.stl" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="0.02 0.02 0.02" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.1" />
+      <inertia ixx="6.666666666666667e-06" ixy="0.0" ixz="0.0" iyy="6.666666666666667e-06" iyz="0.0" izz="6.666666666666667e-06" />
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </inertial>
+  </link>
+  <joint name="camera_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="camera_link" />
+    <origin rpy="0 0 0" xyz="0.098 0.0 0.025" />
+    <axis xyz="0 1 0" />
+  </joint>
+  
+  
+  <ros2_control name="RealRobot" type="system">
+    <hardware>
+      <plugin>andino_base/DiffDriveAndino</plugin>
+      <param name="left_wheel_name">left_wheel_joint</param>
+      <param name="right_wheel_name">right_wheel_joint</param>
+      <param name="serial_device">/dev/ttyUSB_ARDUINO</param>
+      <param name="baud_rate">57600</param>
+      <param name="timeout">1000</param>
+      <param name="enc_ticks_per_rev">585</param>
+    </hardware>
+    <joint name="left_wheel_joint">
+      <command_interface name="velocity">
+        <param name="min">-5</param>
+        <param name="max">5</param>
+      </command_interface>
+      <state_interface name="velocity" />
+      <state_interface name="position" />
+    </joint>
+    <joint name="right_wheel_joint">
+      <command_interface name="velocity">
+        <param name="min">-5</param>
+        <param name="max">5</param>
+      </command_interface>
+      <state_interface name="velocity" />
+      <state_interface name="position" />
+    </joint>
+  </ros2_control>
+</robot>

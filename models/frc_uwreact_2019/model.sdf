@@ -1,0 +1,1125 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.11">
+  <model name="2019_robot">
+    <link name="base_link">
+      <inertial>
+        <pose>0.0051899038461538458 1.501203008056852e-19 0.02252345 0 0 0</pose>
+        <mass>52</mass>
+        <inertia>
+          <ixx>3.13720052219931</ixx>
+          <ixy>4.0513716179934297e-20</ixy>
+          <ixz>-0.15196290171874999</ixz>
+          <iyy>3.70124735471133</iyy>
+          <iyz>1.758238086374542e-19</iyz>
+          <izz>5.012209979178686</izz>
+        </inertia>
+      </inertial>
+      <collision name="base_link_collision">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.81279999999999997 0.71119999999999994 0.13335</size>
+          </box>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <collision name="base_link_fixed_joint_lump__elevator_frame_left_collision_1">
+        <pose>0.13493749999999999 0.24129999999999999 0.58560970000000001 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.050799999999999998 0.025399999999999999 1.0378693999999999</size>
+          </box>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <collision name="base_link_fixed_joint_lump__elevator_frame_right_collision_2">
+        <pose>0.13493749999999999 -0.24129999999999999 0.58560970000000001 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.050799999999999998 0.025399999999999999 1.0378693999999999</size>
+          </box>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <visual name="base_link_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.81279999999999997 0.71119999999999994 0.13335</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Turquoise</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+          <diffuse>0 1 1 1</diffuse>
+          <ambient>0 1 1 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_fixed_joint_lump__elevator_frame_left_visual_1">
+        <pose>0.13493749999999999 0.24129999999999999 0.58560970000000001 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.050799999999999998 0.025399999999999999 1.0378693999999999</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Green</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+          <diffuse>0 1 0 1</diffuse>
+          <ambient>0 1 0 1</ambient>
+        </material>
+      </visual>
+      <visual name="base_link_fixed_joint_lump__elevator_frame_right_visual_2">
+        <pose>0.13493749999999999 -0.24129999999999999 0.58560970000000001 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.050799999999999998 0.025399999999999999 1.0378693999999999</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Green</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+          <diffuse>0 1 0 1</diffuse>
+          <ambient>0 1 0 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name="elevator_joint" type="prismatic">
+      <pose relative_to="base_link">0.13493749999999999 0 0.066674999999999998 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>stage_base</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>0</lower>
+          <upper>0.91439999999999999</upper>
+          <effort>100</effort>
+          <velocity>100</velocity>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="stage_base">
+      <pose relative_to="elevator_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0.50800000000000001 0 0 0</pose>
+        <mass>4</mass>
+        <inertia>
+          <ixx>0.77419199999999955</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.64688042666666634</iyy>
+          <iyz>5.5511151231257827e-17</iyz>
+          <izz>0.12903200000000001</izz>
+        </inertia>
+      </inertial>
+      <collision name="stage_base_collision">
+        <pose>0 0 0.012699999999999999 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.050799999999999998 0.4572 0.025399999999999999</size>
+          </box>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <collision name="stage_base_fixed_joint_lump__stage_right_collision_1">
+        <pose>0 -0.21590000000000001 0.50800000000000001 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.050799999999999998 0.025399999999999999 0.96519999999999995</size>
+          </box>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <collision name="stage_base_fixed_joint_lump__stage_left_collision_2">
+        <pose>0 0.21590000000000001 0.50800000000000001 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.050799999999999998 0.025399999999999999 0.96519999999999995</size>
+          </box>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <collision name="stage_base_fixed_joint_lump__stage_top_collision_3">
+        <pose>0 0 1.0033000000000001 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.050799999999999998 0.4572 0.025399999999999999</size>
+          </box>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <visual name="stage_base_visual">
+        <pose>0 0 0.012699999999999999 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.050799999999999998 0.4572 0.025399999999999999</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Blue</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+          <diffuse>0 0 1 1</diffuse>
+          <ambient>0 0 1 1</ambient>
+        </material>
+      </visual>
+      <visual name="stage_base_fixed_joint_lump__stage_right_visual_1">
+        <pose>0 -0.21590000000000001 0.50800000000000001 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.050799999999999998 0.025399999999999999 0.96519999999999995</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Blue</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+          <diffuse>0 0 1 1</diffuse>
+          <ambient>0 0 1 1</ambient>
+        </material>
+      </visual>
+      <visual name="stage_base_fixed_joint_lump__stage_left_visual_2">
+        <pose>0 0.21590000000000001 0.50800000000000001 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.050799999999999998 0.025399999999999999 0.96519999999999995</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Blue</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+          <diffuse>0 0 1 1</diffuse>
+          <ambient>0 0 1 1</ambient>
+        </material>
+      </visual>
+      <visual name="stage_base_fixed_joint_lump__stage_top_visual_3">
+        <pose>0 0 1.0033000000000001 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.050799999999999998 0.4572 0.025399999999999999</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Blue</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+          <diffuse>0 0 1 1</diffuse>
+          <ambient>0 0 1 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name="carriage_joint" type="prismatic">
+      <pose relative_to="stage_base">0 0 0.025399999999999999 0 0 0</pose>
+      <parent>stage_base</parent>
+      <child>carriage</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>0</lower>
+          <upper>0.71119999999999994</upper>
+          <effort>100</effort>
+          <velocity>100</velocity>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="carriage">
+      <pose relative_to="carriage_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0.127 0 0 0</pose>
+        <mass>2</mass>
+        <inertia>
+          <ixx>0.038279493333333331</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.01118277333333333</iyy>
+          <iyz>0</iyz>
+          <izz>0.027956933333333329</izz>
+        </inertia>
+      </inertial>
+      <collision name="carriage_collision">
+        <pose>0 0 0.127 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.050799999999999998 0.40639999999999998 0.254</size>
+          </box>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <visual name="carriage_visual">
+        <pose>0 0 0.127 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.050799999999999998 0.40639999999999998 0.254</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Gold</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+          <diffuse>0.5 0.310862482 0.0259487499 1</diffuse>
+          <ambient>0.5 0.310862482 0.0259487499 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name="wrist_joint" type="revolute">
+      <pose relative_to="carriage">0.050799999999999998 0.15875 0.050799999999999998 0 0 0</pose>
+      <parent>carriage</parent>
+      <child>wrist_left</child>
+      <axis>
+        <xyz>0 -1 0</xyz>
+        <limit>
+          <lower>0</lower>
+          <upper>1.570796326794897</upper>
+          <effort>1</effort>
+          <velocity>1</velocity>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="wrist_left">
+      <pose relative_to="wrist_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0.22436666666666669 -0.15875 0 0 0 0</pose>
+        <mass>1.5</mass>
+        <inertia>
+          <ixx>0.030477089583333328</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.019973078333333338</iyy>
+          <iyz>0</iyz>
+          <izz>0.049805007916666678</izz>
+        </inertia>
+      </inertial>
+      <collision name="wrist_left_collision">
+        <pose>0.1651 0 0 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.33019999999999999 0.025399999999999999 0.050799999999999998</size>
+          </box>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <collision name="wrist_left_fixed_joint_lump__wrist_end_collision_1">
+        <pose>0.34289999999999998 -0.15875 0 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.025399999999999999 0.34289999999999998 0.050799999999999998</size>
+          </box>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <collision name="wrist_left_fixed_joint_lump__wrist_right_collision_2">
+        <pose>0.1651 -0.3175 0 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.33019999999999999 0.025399999999999999 0.050799999999999998</size>
+          </box>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <visual name="wrist_left_visual">
+        <pose>0.1651 0 0 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.33019999999999999 0.025399999999999999 0.050799999999999998</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Red</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+          <diffuse>1 0 0 1</diffuse>
+          <ambient>1 0 0 1</ambient>
+        </material>
+      </visual>
+      <visual name="wrist_left_fixed_joint_lump__wrist_end_visual_1">
+        <pose>0.34289999999999998 -0.15875 0 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.025399999999999999 0.34289999999999998 0.050799999999999998</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Red</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+          <diffuse>1 0 0 1</diffuse>
+          <ambient>1 0 0 1</ambient>
+        </material>
+      </visual>
+      <visual name="wrist_left_fixed_joint_lump__wrist_right_visual_2">
+        <pose>0.1651 -0.3175 0 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.33019999999999999 0.025399999999999999 0.050799999999999998</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Red</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+          <diffuse>1 0 0 1</diffuse>
+          <ambient>1 0 0 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name="roller_joint" type="revolute">
+      <pose relative_to="wrist_left">0.33019999999999999 -0.15875 -0.050799999999999998 0 0 0</pose>
+      <parent>wrist_left</parent>
+      <child>cargo_roller</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="cargo_roller">
+      <pose relative_to="roller_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 1.5707963267948959 0 0</pose>
+        <mass>0.5</mass>
+        <inertia>
+          <ixx>0.0049798287499999991</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.0049798287499999991</iyy>
+          <iyz>0</iyz>
+          <izz>0.00016129</izz>
+        </inertia>
+      </inertial>
+      <collision name="cargo_roller_collision">
+        <pose>0 0 0 1.5707963267948959 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.34289999999999998</length>
+            <radius>0.025399999999999999</radius>
+          </cylinder>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <visual name="cargo_roller_visual">
+        <pose>0 0 0 1.5707963267948959 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.34289999999999998</length>
+            <radius>0.025399999999999999</radius>
+          </cylinder>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Yellow</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+          <diffuse>1 1 0 1</diffuse>
+          <ambient>1 1 0 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name="lfc_wheel_joint" type="revolute">
+      <pose relative_to="base_link">0.095250000000000001 0.31193739999999998 -0.041318179999999982 -1.5707963267948959 0 0</pose>
+      <parent>base_link</parent>
+      <child>lfc_wheel</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="lfc_wheel">
+      <pose relative_to="lfc_wheel_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.68038799999999999</mass>
+        <inertia>
+          <ixx>0.00113397773204</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.00113397773204</iyy>
+          <iyz>0</iyz>
+          <izz>0.00197531604936</izz>
+        </inertia>
+      </inertial>
+      <collision name="lfc_wheel_collision">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.050799999999999998</length>
+            <radius>0.07619999999999999</radius>
+          </cylinder>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <visual name="lfc_wheel_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.050799999999999998</length>
+            <radius>0.07619999999999999</radius>
+          </cylinder>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Red</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+          <diffuse>1 0 0 1</diffuse>
+          <ambient>1 0 0 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name="lff_wheel_joint" type="revolute">
+      <pose relative_to="base_link">0.28575 0.31193739999999998 -0.028618179999999979 -1.5707963267948959 0 0</pose>
+      <parent>base_link</parent>
+      <child>lff_wheel</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <mimic joint="lfc_wheel_joint">
+          <multiplier>1</multiplier>
+          <offset>0</offset>
+          <reference>0</reference>
+        </mimic>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="lff_wheel">
+      <pose relative_to="lff_wheel_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.68038799999999999</mass>
+        <inertia>
+          <ixx>0.00113397773204</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.00113397773204</iyy>
+          <iyz>0</iyz>
+          <izz>0.00197531604936</izz>
+        </inertia>
+      </inertial>
+      <collision name="lff_wheel_collision">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.050799999999999998</length>
+            <radius>0.07619999999999999</radius>
+          </cylinder>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <visual name="lff_wheel_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.050799999999999998</length>
+            <radius>0.07619999999999999</radius>
+          </cylinder>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Red</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+          <diffuse>1 0 0 1</diffuse>
+          <ambient>1 0 0 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name="lrc_wheel_joint" type="revolute">
+      <pose relative_to="base_link">-0.095250000000000001 0.31193739999999998 -0.041318179999999982 -1.5707963267948959 0 0</pose>
+      <parent>base_link</parent>
+      <child>lrc_wheel</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="lrc_wheel">
+      <pose relative_to="lrc_wheel_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.68038799999999999</mass>
+        <inertia>
+          <ixx>0.00113397773204</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.00113397773204</iyy>
+          <iyz>0</iyz>
+          <izz>0.00197531604936</izz>
+        </inertia>
+      </inertial>
+      <collision name="lrc_wheel_collision">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.050799999999999998</length>
+            <radius>0.07619999999999999</radius>
+          </cylinder>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <visual name="lrc_wheel_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.050799999999999998</length>
+            <radius>0.07619999999999999</radius>
+          </cylinder>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Red</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+          <diffuse>1 0 0 1</diffuse>
+          <ambient>1 0 0 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name="lrr_wheel_joint" type="revolute">
+      <pose relative_to="base_link">-0.28575 0.31193739999999998 -0.028618179999999979 -1.5707963267948959 0 0</pose>
+      <parent>base_link</parent>
+      <child>lrr_wheel</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <mimic joint="lrc_wheel_joint">
+          <multiplier>1</multiplier>
+          <offset>0</offset>
+          <reference>0</reference>
+        </mimic>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="lrr_wheel">
+      <pose relative_to="lrr_wheel_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.68038799999999999</mass>
+        <inertia>
+          <ixx>0.00113397773204</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.00113397773204</iyy>
+          <iyz>0</iyz>
+          <izz>0.00197531604936</izz>
+        </inertia>
+      </inertial>
+      <collision name="lrr_wheel_collision">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.050799999999999998</length>
+            <radius>0.07619999999999999</radius>
+          </cylinder>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <visual name="lrr_wheel_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.050799999999999998</length>
+            <radius>0.07619999999999999</radius>
+          </cylinder>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Red</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+          <diffuse>1 0 0 1</diffuse>
+          <ambient>1 0 0 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name="rfc_wheel_joint" type="revolute">
+      <pose relative_to="base_link">0.095250000000000001 -0.31193739999999998 -0.041318179999999982 -1.5707963267948959 0 0</pose>
+      <parent>base_link</parent>
+      <child>rfc_wheel</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="rfc_wheel">
+      <pose relative_to="rfc_wheel_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.68038799999999999</mass>
+        <inertia>
+          <ixx>0.00113397773204</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.00113397773204</iyy>
+          <iyz>0</iyz>
+          <izz>0.00197531604936</izz>
+        </inertia>
+      </inertial>
+      <collision name="rfc_wheel_collision">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.050799999999999998</length>
+            <radius>0.07619999999999999</radius>
+          </cylinder>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <visual name="rfc_wheel_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.050799999999999998</length>
+            <radius>0.07619999999999999</radius>
+          </cylinder>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Red</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+          <diffuse>1 0 0 1</diffuse>
+          <ambient>1 0 0 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name="rff_wheel_joint" type="revolute">
+      <pose relative_to="base_link">0.28575 -0.31193739999999998 -0.028618179999999979 -1.5707963267948959 0 0</pose>
+      <parent>base_link</parent>
+      <child>rff_wheel</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <mimic joint="rfc_wheel_joint">
+          <multiplier>1</multiplier>
+          <offset>0</offset>
+          <reference>0</reference>
+        </mimic>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="rff_wheel">
+      <pose relative_to="rff_wheel_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.68038799999999999</mass>
+        <inertia>
+          <ixx>0.00113397773204</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.00113397773204</iyy>
+          <iyz>0</iyz>
+          <izz>0.00197531604936</izz>
+        </inertia>
+      </inertial>
+      <collision name="rff_wheel_collision">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.050799999999999998</length>
+            <radius>0.07619999999999999</radius>
+          </cylinder>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <visual name="rff_wheel_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.050799999999999998</length>
+            <radius>0.07619999999999999</radius>
+          </cylinder>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Red</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+          <diffuse>1 0 0 1</diffuse>
+          <ambient>1 0 0 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name="rrc_wheel_joint" type="revolute">
+      <pose relative_to="base_link">-0.095250000000000001 -0.31193739999999998 -0.041318179999999982 -1.5707963267948959 0 0</pose>
+      <parent>base_link</parent>
+      <child>rrc_wheel</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="rrc_wheel">
+      <pose relative_to="rrc_wheel_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.68038799999999999</mass>
+        <inertia>
+          <ixx>0.00113397773204</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.00113397773204</iyy>
+          <iyz>0</iyz>
+          <izz>0.00197531604936</izz>
+        </inertia>
+      </inertial>
+      <collision name="rrc_wheel_collision">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.050799999999999998</length>
+            <radius>0.07619999999999999</radius>
+          </cylinder>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <visual name="rrc_wheel_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.050799999999999998</length>
+            <radius>0.07619999999999999</radius>
+          </cylinder>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Red</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+          <diffuse>1 0 0 1</diffuse>
+          <ambient>1 0 0 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name="rrr_wheel_joint" type="revolute">
+      <pose relative_to="base_link">-0.28575 -0.31193739999999998 -0.028618179999999979 -1.5707963267948959 0 0</pose>
+      <parent>base_link</parent>
+      <child>rrr_wheel</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <mimic joint="rrc_wheel_joint">
+          <multiplier>1</multiplier>
+          <offset>0</offset>
+          <reference>0</reference>
+        </mimic>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name="rrr_wheel">
+      <pose relative_to="rrr_wheel_joint">0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.68038799999999999</mass>
+        <inertia>
+          <ixx>0.00113397773204</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.00113397773204</iyy>
+          <iyz>0</iyz>
+          <izz>0.00197531604936</izz>
+        </inertia>
+      </inertial>
+      <collision name="rrr_wheel_collision">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.050799999999999998</length>
+            <radius>0.07619999999999999</radius>
+          </cylinder>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <visual name="rrr_wheel_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.050799999999999998</length>
+            <radius>0.07619999999999999</radius>
+          </cylinder>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Red</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+          <diffuse>1 0 0 1</diffuse>
+          <ambient>1 0 0 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <plugin name="carriage_joint_mimic_joint_plugin" filename="libroboticsgroup_gazebo_mimic_joint_plugin.so">
+      <joint>elevator_joint</joint>
+      <mimicJoint>carriage_joint</mimicJoint>
+      <robotNamespace>/</robotNamespace>
+    </plugin>
+    <plugin name="frc_robot_sim" filename="libfrc_robot_sim.so">
+      <robotNamespace>/</robotNamespace>
+    </plugin>
+    <frame name="elevator_frame_left_joint" attached_to="base_link">
+      <pose>0.13493749999999999 0.2286 0.066674999999999998 0 0 0</pose>
+    </frame>
+    <frame name="elevator_frame_left" attached_to="elevator_frame_left_joint">
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name="stage_right_joint" attached_to="stage_base">
+      <pose>0 -0.2286 0.025399999999999999 0 0 0</pose>
+    </frame>
+    <frame name="stage_right" attached_to="stage_right_joint">
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name="stage_top_joint" attached_to="stage_left">
+      <pose>0 -0.2286 0.96519999999999995 0 0 0</pose>
+    </frame>
+    <frame name="stage_top" attached_to="stage_top_joint">
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name="state_left_joint" attached_to="stage_base">
+      <pose>0 0.2286 0.025399999999999999 0 0 0</pose>
+    </frame>
+    <frame name="stage_left" attached_to="state_left_joint">
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name="wrist_right_joint" attached_to="wrist_end">
+      <pose>-0.33019999999999999 -0.15875 0 0 0 0</pose>
+    </frame>
+    <frame name="wrist_right" attached_to="wrist_right_joint">
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name="wrist_end_joint" attached_to="wrist_left">
+      <pose>0.33019999999999999 -0.15875 0 0 0 0</pose>
+    </frame>
+    <frame name="wrist_end" attached_to="wrist_end_joint">
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name="elevator_frame_right_joint" attached_to="base_link">
+      <pose>0.13493749999999999 -0.2286 0.066674999999999998 0 0 0</pose>
+    </frame>
+    <frame name="elevator_frame_right" attached_to="elevator_frame_right_joint">
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+  </model>
+</sdf>

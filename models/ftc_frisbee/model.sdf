@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.11">
+  <model name="Frisbee">
+    <link name="link">
+      <pose>0 0 0 1.5707959999999999 0 0</pose>
+      <inertial>
+        <mass>0.17499999999999999</mass>
+        <inertia>
+          <ixx>0.00087200000000000005</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.00087200000000000005</iyy>
+          <iyz>0</iyz>
+          <izz>0.0017080000000000001</izz>
+        </inertia>
+      </inertial>
+      <collision name="collision">
+        <geometry>
+          <mesh>
+            <uri>model://ftc_frisbee/meshes/collision.stl</uri>
+            <scale>0.025399999999999999 0.025399999999999999 0.025399999999999999</scale>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <material>
+          <ambient>1 0 0 1</ambient>
+          <diffuse>1 0 0 1</diffuse>
+          <specular>1 0 0 1</specular>
+        </material>
+        <geometry>
+          <mesh>
+            <uri>model://ftc_frisbee/meshes/visual.stl</uri>
+            <scale>0.025399999999999999 0.025399999999999999 0.025399999999999999</scale>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

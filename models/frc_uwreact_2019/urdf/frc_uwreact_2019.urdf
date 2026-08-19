@@ -1,0 +1,719 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="2019_robot">
+  
+  <material name="Grey">
+    <color rgba="0.3 0.3 0.3 1" />
+    
+  </material>
+  <material name="DarkGrey">
+    <color rgba="0.175 0.175 0.175 1" />
+  </material>
+  <material name="White">
+    <color rgba="1 1 1 1" />
+  </material>
+  <material name="FlatBlack">
+    <color rgba="0.1 0.1 0.1 1" />
+  </material>
+  <material name="Black">
+    <color rgba="0 0 0 1" />
+  </material>
+  <material name="Red">
+    <color rgba="1 0 0 1" />
+  </material>
+  <material name="RedBright">
+    <color rgba="0.87 0.26 0.07 1" />
+  </material>
+  <material name="Green">
+    <color rgba="0 1 0 1" />
+  </material>
+  <material name="Blue">
+    <color rgba="0 0 1 1" />
+  </material>
+  <material name="SkyBlue">
+    <color rgba="0.13 0.44 0.70 1" />
+  </material>
+  <material name="Yellow">
+    <color rgba="1 1 0 1" />
+  </material>
+  <material name="ZincYellow">
+    <color rgba="0.9725 0.9529 0.2078 1" />
+  </material>
+  <material name="DarkYellow">
+    <color rgba="0.7 0.7 0 1" />
+  </material>
+  <material name="Purple">
+    <color rgba="1 0 1 1" />
+  </material>
+  <material name="Turquoise">
+    <color rgba="0 1 1 1" />
+  </material>
+  <material name="Orange">
+    <color rgba="0 1 1 1" />
+  </material>
+  <material name="Indigo">
+    <color rgba="0 1 1 1" />
+  </material>
+  <material name="Gold">
+    <color rgba="0.400000 0.248690 0.020759 1" />
+  </material>
+  
+  
+  <link name="base_link">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="50" />
+      <inertia ixx="2.1816152604166668" ixy="0" ixz="0" iyy="2.826775260416667" iyz="0" izz="4.860205333333333" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="0.8128 0.7111999999999999 0.13335" />
+      </geometry>
+      <material name="Turquoise" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="0.8128 0.7111999999999999 0.13335" />
+      </geometry>
+    </collision>
+  </link>
+  <gazebo reference="base_link">
+    <material>Gazebo/Turquoise</material>
+  </gazebo>
+  <link name="elevator_frame_left">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0.0127 0.5189347" />
+      <mass value="1" />
+      <inertia ixx="0.08981817095469664" ixy="0" ixz="0" iyy="0.08997946095469665" iyz="0" izz="0.00026881666666666665" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0.0127 0.5189347" />
+      <geometry>
+        <box size="0.0508 0.0254 1.0378694" />
+      </geometry>
+      <material name="Green" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0.0127 0.5189347" />
+      <geometry>
+        <box size="0.0508 0.0254 1.0378694" />
+      </geometry>
+    </collision>
+  </link>
+  <gazebo reference="elevator_frame_left">
+    <material>Gazebo/Green</material>
+  </gazebo>
+  <link name="elevator_frame_right">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 -0.0127 0.5189347" />
+      <mass value="1" />
+      <inertia ixx="0.08981817095469664" ixy="0" ixz="0" iyy="0.08997946095469665" iyz="0" izz="0.00026881666666666665" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 -0.0127 0.5189347" />
+      <geometry>
+        <box size="0.0508 0.0254 1.0378694" />
+      </geometry>
+      <material name="Green" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 -0.0127 0.5189347" />
+      <geometry>
+        <box size="0.0508 0.0254 1.0378694" />
+      </geometry>
+    </collision>
+  </link>
+  <gazebo reference="elevator_frame_right">
+    <material>Gazebo/Green</material>
+  </gazebo>
+  <link name="stage_base">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0.0127" />
+      <mass value="1" />
+      <inertia ixx="0.017473083333333334" ixy="0" ixz="0" iyy="0.00026881666666666665" iyz="0" izz="0.01763437333333333" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0.0127" />
+      <geometry>
+        <box size="0.0508 0.4572 0.0254" />
+      </geometry>
+      <material name="Blue" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0.0127" />
+      <geometry>
+        <box size="0.0508 0.4572 0.0254" />
+      </geometry>
+    </collision>
+  </link>
+  <gazebo reference="stage_base">
+    <material>Gazebo/Blue</material>
+  </gazebo>
+  <link name="stage_top">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0.0127" />
+      <mass value="1" />
+      <inertia ixx="0.017473083333333334" ixy="0" ixz="0" iyy="0.00026881666666666665" iyz="0" izz="0.01763437333333333" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0.0127" />
+      <geometry>
+        <box size="0.0508 0.4572 0.0254" />
+      </geometry>
+      <material name="Blue" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0.0127" />
+      <geometry>
+        <box size="0.0508 0.4572 0.0254" />
+      </geometry>
+    </collision>
+  </link>
+  <gazebo reference="stage_top">
+    <material>Gazebo/Blue</material>
+  </gazebo>
+  <link name="stage_left">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 -0.0127 0.4826" />
+      <mass value="1" />
+      <inertia ixx="0.07768801666666666" ixy="0" ixz="0" iyy="0.07784930666666666" iyz="0" izz="0.00026881666666666665" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 -0.0127 0.4826" />
+      <geometry>
+        <box size="0.0508 0.0254 0.9652" />
+      </geometry>
+      <material name="Blue" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 -0.0127 0.4826" />
+      <geometry>
+        <box size="0.0508 0.0254 0.9652" />
+      </geometry>
+    </collision>
+  </link>
+  <gazebo reference="stage_left">
+    <material>Gazebo/Blue</material>
+  </gazebo>
+  <link name="stage_right">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0.0127 0.4826" />
+      <mass value="1" />
+      <inertia ixx="0.07768801666666666" ixy="0" ixz="0" iyy="0.07784930666666666" iyz="0" izz="0.00026881666666666665" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0.0127 0.4826" />
+      <geometry>
+        <box size="0.0508 0.0254 0.9652" />
+      </geometry>
+      <material name="Blue" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0.0127 0.4826" />
+      <geometry>
+        <box size="0.0508 0.0254 0.9652" />
+      </geometry>
+    </collision>
+  </link>
+  <gazebo reference="stage_right">
+    <material>Gazebo/Blue</material>
+  </gazebo>
+  <link name="carriage">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0.127" />
+      <mass value="2" />
+      <inertia ixx="0.03827949333333333" ixy="0" ixz="0" iyy="0.011182773333333333" iyz="0" izz="0.027956933333333333" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0.127" />
+      <geometry>
+        <box size="0.0508 0.4064 0.254" />
+      </geometry>
+      <material name="Gold" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0.127" />
+      <geometry>
+        <box size="0.0508 0.4064 0.254" />
+      </geometry>
+    </collision>
+  </link>
+  <gazebo reference="carriage">
+    <material>Gazebo/Gold</material>
+  </gazebo>
+  <link name="wrist_left">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.1651 0 0" />
+      <mass value="0.5" />
+      <inertia ixx="0.00013440833333333333" ixy="0" ixz="0" iyy="0.004650528333333333" iyz="0" izz="0.0045698833333333334" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0.1651 0 0" />
+      <geometry>
+        <box size="0.3302 0.0254 0.0508" />
+      </geometry>
+      <material name="Red" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0.1651 0 0" />
+      <geometry>
+        <box size="0.3302 0.0254 0.0508" />
+      </geometry>
+    </collision>
+  </link>
+  <gazebo reference="wrist_left">
+    <material>Gazebo/Red</material>
+  </gazebo>
+  <link name="wrist_right">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.1651 0 0" />
+      <mass value="0.5" />
+      <inertia ixx="0.00013440833333333333" ixy="0" ixz="0" iyy="0.004650528333333333" iyz="0" izz="0.0045698833333333334" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0.1651 0 0" />
+      <geometry>
+        <box size="0.3302 0.0254 0.0508" />
+      </geometry>
+      <material name="Red" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0.1651 0 0" />
+      <geometry>
+        <box size="0.3302 0.0254 0.0508" />
+      </geometry>
+    </collision>
+  </link>
+  <gazebo reference="wrist_right">
+    <material>Gazebo/Red</material>
+  </gazebo>
+  <link name="wrist_end">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.0127 0 0" />
+      <mass value="0.5" />
+      <inertia ixx="0.005006710416666666" ixy="0" ixz="0" iyy="0.00013440833333333333" iyz="0" izz="0.004926065416666666" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0.0127 0 0" />
+      <geometry>
+        <box size="0.0254 0.3429 0.0508" />
+      </geometry>
+      <material name="Red" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0.0127 0 0" />
+      <geometry>
+        <box size="0.0254 0.3429 0.0508" />
+      </geometry>
+    </collision>
+  </link>
+  <gazebo reference="wrist_end">
+    <material>Gazebo/Red</material>
+  </gazebo>
+  <link name="cargo_roller">
+    <inertial>
+      <origin rpy="1.5707963267948966 0 0" xyz="0 0 0" />
+      <mass value="0.5" />
+      <inertia ixx="0.004979828749999999" ixy="0" ixz="0" iyy="0.004979828749999999" iyz="0" izz="0.00016129" />
+    </inertial>
+    <visual>
+      <origin rpy="1.5707963267948966 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.3429" radius="0.0254" />
+      </geometry>
+      <material name="Yellow" />
+    </visual>
+    <collision>
+      <origin rpy="1.5707963267948966 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.3429" radius="0.0254" />
+      </geometry>
+    </collision>
+  </link>
+  <gazebo reference="cargo_roller">
+    <material>Gazebo/Yellow</material>
+  </gazebo>
+  
+  <joint name="elevator_frame_left_joint" type="fixed">
+    <origin xyz="0.1349375 0.2286 0.066675" />
+    <parent link="base_link" />
+    <child link="elevator_frame_left" />
+  </joint>
+  <joint name="elevator_frame_right_joint" type="fixed">
+    <origin xyz="0.1349375 -0.2286 0.066675" />
+    <parent link="base_link" />
+    <child link="elevator_frame_right" />
+  </joint>
+  <joint name="elevator_joint" type="prismatic">
+    <axis xyz="0 0 1" />
+    <limit effort="100" lower="0" upper="0.9144" velocity="100" />
+    <origin xyz="0 -0.2286 0" />
+    <parent link="elevator_frame_left" />
+    <child link="stage_base" />
+  </joint>
+  <joint name="state_left_joint" type="fixed">
+    <origin xyz="0 0.2286 0.0254" />
+    <parent link="stage_base" />
+    <child link="stage_left" />
+  </joint>
+  <joint name="stage_right_joint" type="fixed">
+    <origin xyz="0 -0.2286  0.0254" />
+    <parent link="stage_base" />
+    <child link="stage_right" />
+  </joint>
+  <joint name="stage_top_joint" type="fixed">
+    <origin xyz="0 -0.2286 0.9652" />
+    <parent link="stage_left" />
+    <child link="stage_top" />
+  </joint>
+  <joint name="carriage_joint" type="prismatic">
+    <axis xyz="0 0 1" />
+    <limit effort="100" lower="0" upper="0.7111999999999999" velocity="100" />
+    <origin xyz="0 -0.2286 0" />
+    <parent link="stage_left" />
+    <child link="carriage" />
+    
+  </joint>
+  <gazebo>
+    
+    
+    <plugin filename="libroboticsgroup_gazebo_mimic_joint_plugin.so" name="carriage_joint_mimic_joint_plugin">
+      <joint>elevator_joint</joint>
+      <mimicJoint>carriage_joint</mimicJoint>
+      <robotNamespace>/</robotNamespace>
+    </plugin>
+  </gazebo>
+  <joint name="wrist_joint" type="revolute">
+    <axis xyz="0 -1 0" />
+    <limit effort="1" lower="0" upper="1.5707963267948966" velocity="1" />
+    <origin xyz="0.0508 0.15875 0.0508" />
+    <parent link="carriage" />
+    <child link="wrist_left" />
+  </joint>
+  <joint name="wrist_end_joint" type="fixed">
+    <origin xyz="0.3302 -0.15875 0" />
+    <parent link="wrist_left" />
+    <child link="wrist_end" />
+  </joint>
+  <joint name="wrist_right_joint" type="fixed">
+    <origin xyz="-0.3302 -0.15875 0" />
+    <parent link="wrist_end" />
+    <child link="wrist_right" />
+  </joint>
+  <joint name="roller_joint" type="continuous">
+    <axis xyz="0 1 0" />
+    <origin xyz="0 0 -0.0508" />
+    <parent link="wrist_end" />
+    <child link="cargo_roller" />
+  </joint>
+  <joint name="lff_wheel_joint" type="continuous">
+    <origin rpy="-1.5707963267948966 0 0" xyz="0.28575  0.3119374 -0.028618179999999983" />
+    <axis xyz="0 0 1" />
+    <parent link="base_link" />
+    <child link="lff_wheel" />
+    
+    <mimic joint="lfc_wheel_joint" />
+  </joint>
+  <gazebo>
+    <joint name="lff_wheel_joint_gearbox" type="gearbox">
+      <parent>lfc_wheel</parent>
+      <child>lff_wheel</child>
+      <gearbox_reference_body>base_link</gearbox_reference_body>
+      <gearbox_ratio>-1</gearbox_ratio>
+      <axis>
+        <xyz>0 1 0</xyz>
+      </axis>
+      <axis2>
+        <xyz>0 1 0</xyz>
+      </axis2>
+    </joint>
+  </gazebo>
+  <link name="lff_wheel">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="0.680388" />
+      <inertia ixx="0.0011339777320399996" ixy="0" ixz="0" iyy="0.0011339777320399996" iyz="0" izz="0.0019753160493599996" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.0508" radius="0.07619999999999999" />
+      </geometry>
+      <material name="Red" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.0508" radius="0.07619999999999999" />
+      </geometry>
+    </collision>
+  </link>
+  <gazebo reference="lff_wheel">
+    <material>Gazebo/Red</material>
+  </gazebo>
+  <joint name="lfc_wheel_joint" type="continuous">
+    <origin rpy="-1.5707963267948966 0 0" xyz="0.09525  0.3119374 -0.04131817999999998" />
+    <axis xyz="0 0 1" />
+    <parent link="base_link" />
+    <child link="lfc_wheel" />
+    <sensor name="lfc_wheel_joint_enc" type="encoder" />
+  </joint>
+  <link name="lfc_wheel">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="0.680388" />
+      <inertia ixx="0.0011339777320399996" ixy="0" ixz="0" iyy="0.0011339777320399996" iyz="0" izz="0.0019753160493599996" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.0508" radius="0.07619999999999999" />
+      </geometry>
+      <material name="Red" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.0508" radius="0.07619999999999999" />
+      </geometry>
+    </collision>
+  </link>
+  <gazebo reference="lfc_wheel">
+    <material>Gazebo/Red</material>
+  </gazebo>
+  <joint name="lrc_wheel_joint" type="continuous">
+    <origin rpy="-1.5707963267948966 0 0" xyz="-0.09525 0.3119374  -0.04131817999999998" />
+    <axis xyz="0 0 1" />
+    <parent link="base_link" />
+    <child link="lrc_wheel" />
+    <sensor name="lrc_wheel_joint_enc" type="encoder" />
+  </joint>
+  <link name="lrc_wheel">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="0.680388" />
+      <inertia ixx="0.0011339777320399996" ixy="0" ixz="0" iyy="0.0011339777320399996" iyz="0" izz="0.0019753160493599996" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.0508" radius="0.07619999999999999" />
+      </geometry>
+      <material name="Red" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.0508" radius="0.07619999999999999" />
+      </geometry>
+    </collision>
+  </link>
+  <gazebo reference="lrc_wheel">
+    <material>Gazebo/Red</material>
+  </gazebo>
+  <joint name="lrr_wheel_joint" type="continuous">
+    <origin rpy="-1.5707963267948966 0 0" xyz="-0.28575 0.3119374  -0.028618179999999983" />
+    <axis xyz="0 0 1" />
+    <parent link="base_link" />
+    <child link="lrr_wheel" />
+    
+    <mimic joint="lrc_wheel_joint" />
+  </joint>
+  <gazebo>
+    <joint name="lrr_wheel_joint_gearbox" type="gearbox">
+      <parent>lrc_wheel</parent>
+      <child>lrr_wheel</child>
+      <gearbox_reference_body>base_link</gearbox_reference_body>
+      <gearbox_ratio>-1</gearbox_ratio>
+      <axis>
+        <xyz>0 1 0</xyz>
+      </axis>
+      <axis2>
+        <xyz>0 1 0</xyz>
+      </axis2>
+    </joint>
+  </gazebo>
+  <link name="lrr_wheel">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="0.680388" />
+      <inertia ixx="0.0011339777320399996" ixy="0" ixz="0" iyy="0.0011339777320399996" iyz="0" izz="0.0019753160493599996" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.0508" radius="0.07619999999999999" />
+      </geometry>
+      <material name="Red" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.0508" radius="0.07619999999999999" />
+      </geometry>
+    </collision>
+  </link>
+  <gazebo reference="lrr_wheel">
+    <material>Gazebo/Red</material>
+  </gazebo>
+  <joint name="rff_wheel_joint" type="continuous">
+    <origin rpy="-1.5707963267948966 0 0" xyz="0.28575  -0.3119374 -0.028618179999999983" />
+    <axis xyz="0 0 1" />
+    <parent link="base_link" />
+    <child link="rff_wheel" />
+    
+    <mimic joint="rfc_wheel_joint" />
+  </joint>
+  <gazebo>
+    <joint name="rff_wheel_joint_gearbox" type="gearbox">
+      <parent>rfc_wheel</parent>
+      <child>rff_wheel</child>
+      <gearbox_reference_body>base_link</gearbox_reference_body>
+      <gearbox_ratio>-1</gearbox_ratio>
+      <axis>
+        <xyz>0 1 0</xyz>
+      </axis>
+      <axis2>
+        <xyz>0 1 0</xyz>
+      </axis2>
+    </joint>
+  </gazebo>
+  <link name="rff_wheel">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="0.680388" />
+      <inertia ixx="0.0011339777320399996" ixy="0" ixz="0" iyy="0.0011339777320399996" iyz="0" izz="0.0019753160493599996" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.0508" radius="0.07619999999999999" />
+      </geometry>
+      <material name="Red" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.0508" radius="0.07619999999999999" />
+      </geometry>
+    </collision>
+  </link>
+  <gazebo reference="rff_wheel">
+    <material>Gazebo/Red</material>
+  </gazebo>
+  <joint name="rfc_wheel_joint" type="continuous">
+    <origin rpy="-1.5707963267948966 0 0" xyz="0.09525  -0.3119374 -0.04131817999999998" />
+    <axis xyz="0 0 1" />
+    <parent link="base_link" />
+    <child link="rfc_wheel" />
+    <sensor name="rfc_wheel_joint_enc" type="encoder" />
+  </joint>
+  <link name="rfc_wheel">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="0.680388" />
+      <inertia ixx="0.0011339777320399996" ixy="0" ixz="0" iyy="0.0011339777320399996" iyz="0" izz="0.0019753160493599996" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.0508" radius="0.07619999999999999" />
+      </geometry>
+      <material name="Red" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.0508" radius="0.07619999999999999" />
+      </geometry>
+    </collision>
+  </link>
+  <gazebo reference="rfc_wheel">
+    <material>Gazebo/Red</material>
+  </gazebo>
+  <joint name="rrc_wheel_joint" type="continuous">
+    <origin rpy="-1.5707963267948966 0 0" xyz="-0.09525 -0.3119374  -0.04131817999999998" />
+    <axis xyz="0 0 1" />
+    <parent link="base_link" />
+    <child link="rrc_wheel" />
+    <sensor name="rrc_wheel_joint_enc" type="encoder" />
+  </joint>
+  <link name="rrc_wheel">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="0.680388" />
+      <inertia ixx="0.0011339777320399996" ixy="0" ixz="0" iyy="0.0011339777320399996" iyz="0" izz="0.0019753160493599996" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.0508" radius="0.07619999999999999" />
+      </geometry>
+      <material name="Red" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.0508" radius="0.07619999999999999" />
+      </geometry>
+    </collision>
+  </link>
+  <gazebo reference="rrc_wheel">
+    <material>Gazebo/Red</material>
+  </gazebo>
+  <joint name="rrr_wheel_joint" type="continuous">
+    <origin rpy="-1.5707963267948966 0 0" xyz="-0.28575 -0.3119374  -0.028618179999999983" />
+    <axis xyz="0 0 1" />
+    <parent link="base_link" />
+    <child link="rrr_wheel" />
+    
+    <mimic joint="rrc_wheel_joint" />
+  </joint>
+  <gazebo>
+    <joint name="rrr_wheel_joint_gearbox" type="gearbox">
+      <parent>rrc_wheel</parent>
+      <child>rrr_wheel</child>
+      <gearbox_reference_body>base_link</gearbox_reference_body>
+      <gearbox_ratio>-1</gearbox_ratio>
+      <axis>
+        <xyz>0 1 0</xyz>
+      </axis>
+      <axis2>
+        <xyz>0 1 0</xyz>
+      </axis2>
+    </joint>
+  </gazebo>
+  <link name="rrr_wheel">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="0.680388" />
+      <inertia ixx="0.0011339777320399996" ixy="0" ixz="0" iyy="0.0011339777320399996" iyz="0" izz="0.0019753160493599996" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.0508" radius="0.07619999999999999" />
+      </geometry>
+      <material name="Red" />
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <cylinder length="0.0508" radius="0.07619999999999999" />
+      </geometry>
+    </collision>
+  </link>
+  <gazebo reference="rrr_wheel">
+    <material>Gazebo/Red</material>
+  </gazebo>
+  <gazebo>
+    <plugin filename="libfrc_robot_sim.so" name="frc_robot_sim">
+      <robotNamespace>/</robotNamespace>
+      
+      
+      
+      
+    </plugin>
+  </gazebo>
+</robot>

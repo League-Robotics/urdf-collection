@@ -1,11 +1,6 @@
-# colcon
-build/
-install/
-log/
-
-# fetched upstream descriptions — pulled by ./fetch_models.sh, never committed
-models/*
-!models/romi_description/
+# Upstream checkouts and mesh processing scratch. `models/` is generated from
+# these and IS committed; this tree is not.
+.sources/
 
 # python
 __pycache__/

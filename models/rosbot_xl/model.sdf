@@ -1,0 +1,370 @@
+<sdf version='1.11'>
+  <model name='rosbot_xl'>
+    <link name='base_link'>
+      <inertial>
+        <pose>0 0 0.083799999999999999 0 0 0</pose>
+        <mass>3.5</mass>
+        <inertia>
+          <ixx>0.01393</ixx>
+          <ixy>-2.0968096999999998e-05</ixy>
+          <ixz>1.0399694e-05</ixz>
+          <iyy>0.01081</iyy>
+          <iyz>5.9372953e-05</iyz>
+          <izz>0.020480000000000002</izz>
+        </inertia>
+      </inertial>
+      <collision name='base_link_fixed_joint_lump__body_link_collision'>
+        <pose>0 0 0.048000000000000001 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://rosbot_xl/meshes/body_colision.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name='base_link_fixed_joint_lump__antenna_connector_link_collision_1'>
+        <pose>-0.16 -0.055 0.11144999999999999 -0.53888861424848511 -0.70928117705209737 0.37135110709929736</pose>
+        <geometry>
+          <cylinder>
+            <length>0.02</length>
+            <radius>0.0070000000000000001</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name='base_link_fixed_joint_lump__antenna_link_collision_2'>
+        <pose>-0.15322398966693301 -0.033283375664417823 0.1628146467660859 -0.41664918550157753 0.27567045150119723 -0.11988356358260899</pose>
+        <geometry>
+          <cylinder>
+            <length>0.10000000000000001</length>
+            <radius>0.0051999999999999998</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name='base_link_fixed_joint_lump__body_link_visual'>
+        <pose>0 0 0.048000000000000001 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://rosbot_xl/meshes/body.glb</uri>
+          </mesh>
+        </geometry>
+      </visual>
+      <visual name='base_link_fixed_joint_lump__antenna_connector_link_visual_1'>
+        <pose>-0.155 -0.055 0.11144999999999999 -0.39999999999999997 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://rosbot_xl/meshes/antenna_connector.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+      <visual name='base_link_fixed_joint_lump__antenna_link_visual_2'>
+        <pose>-0.16800000000000001 -0.0518846532615308 0.1188184879520231 -0.41664918550157753 0.27567045150119723 -0.11988356358260899</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://rosbot_xl/meshes/antenna.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+    <joint name='fl_wheel_joint' type='revolute'>
+      <pose relative_to='base_link'>0.085000000000000006 0.124 0.048000000000000001 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>fl_wheel_link</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <effort>1.5</effort>
+          <velocity>30</velocity>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <damping>0.001</damping>
+          <friction>0.001</friction>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='fl_wheel_link'>
+      <pose relative_to='fl_wheel_joint'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.050999999999999997</mass>
+        <inertia>
+          <ixx>5.0587412999999998e-05</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>8.5933191999999997e-05</iyy>
+          <iyz>0</iyz>
+          <izz>5.0587829000000003e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name='fl_wheel_link_collision'>
+        <pose>0 0 0 1.5707963267948959 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.035999999999999997</length>
+            <radius>0.048000000000000001</radius>
+          </cylinder>
+        </geometry>
+        <surface>
+          <friction>
+            <ode>
+              <mu>1</mu>
+              <mu2>1</mu2>
+              <slip1>0.035000000000000003</slip1>
+              <slip2>0</slip2>
+              <fdir1>0 0 1</fdir1>
+            </ode>
+          </friction>
+          <contact>
+            <ode/>
+          </contact>
+        </surface>
+      </collision>
+      <visual name='fl_wheel_link_visual'>
+        <pose>0 0 0 0 0 3.1415926535897931</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://rosbot_xl/meshes/wheel_b.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+    <joint name='fr_wheel_joint' type='revolute'>
+      <pose relative_to='base_link'>0.085000000000000006 -0.124 0.048000000000000001 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>fr_wheel_link</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <effort>1.5</effort>
+          <velocity>30</velocity>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <damping>0.001</damping>
+          <friction>0.001</friction>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='fr_wheel_link'>
+      <pose relative_to='fr_wheel_joint'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.050999999999999997</mass>
+        <inertia>
+          <ixx>5.0587412999999998e-05</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>8.5933191999999997e-05</iyy>
+          <iyz>0</iyz>
+          <izz>5.0587829000000003e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name='fr_wheel_link_collision'>
+        <pose>0 0 0 1.5707963267948959 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.035999999999999997</length>
+            <radius>0.048000000000000001</radius>
+          </cylinder>
+        </geometry>
+        <surface>
+          <friction>
+            <ode>
+              <mu>1</mu>
+              <mu2>1</mu2>
+              <slip1>0.035000000000000003</slip1>
+              <slip2>0</slip2>
+              <fdir1>0 0 1</fdir1>
+            </ode>
+          </friction>
+          <contact>
+            <ode/>
+          </contact>
+        </surface>
+      </collision>
+      <visual name='fr_wheel_link_visual'>
+        <pose>0 0 0 0 0 3.1415926535897931</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://rosbot_xl/meshes/wheel_a.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+    <joint name='rl_wheel_joint' type='revolute'>
+      <pose relative_to='base_link'>-0.085000000000000006 0.124 0.048000000000000001 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>rl_wheel_link</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <effort>1.5</effort>
+          <velocity>30</velocity>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <damping>0.001</damping>
+          <friction>0.001</friction>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='rl_wheel_link'>
+      <pose relative_to='rl_wheel_joint'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.050999999999999997</mass>
+        <inertia>
+          <ixx>5.0587412999999998e-05</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>8.5933191999999997e-05</iyy>
+          <iyz>0</iyz>
+          <izz>5.0587829000000003e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name='rl_wheel_link_collision'>
+        <pose>0 0 0 1.5707963267948959 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.035999999999999997</length>
+            <radius>0.048000000000000001</radius>
+          </cylinder>
+        </geometry>
+        <surface>
+          <friction>
+            <ode>
+              <mu>1</mu>
+              <mu2>1</mu2>
+              <slip1>0.035000000000000003</slip1>
+              <slip2>0</slip2>
+              <fdir1>0 0 1</fdir1>
+            </ode>
+          </friction>
+          <contact>
+            <ode/>
+          </contact>
+        </surface>
+      </collision>
+      <visual name='rl_wheel_link_visual'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://rosbot_xl/meshes/wheel_a.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+    <joint name='rr_wheel_joint' type='revolute'>
+      <pose relative_to='base_link'>-0.085000000000000006 -0.124 0.048000000000000001 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>rr_wheel_link</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <effort>1.5</effort>
+          <velocity>30</velocity>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <damping>0.001</damping>
+          <friction>0.001</friction>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='rr_wheel_link'>
+      <pose relative_to='rr_wheel_joint'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.050999999999999997</mass>
+        <inertia>
+          <ixx>5.0587412999999998e-05</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>8.5933191999999997e-05</iyy>
+          <iyz>0</iyz>
+          <izz>5.0587829000000003e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name='rr_wheel_link_collision'>
+        <pose>0 0 0 1.5707963267948959 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.035999999999999997</length>
+            <radius>0.048000000000000001</radius>
+          </cylinder>
+        </geometry>
+        <surface>
+          <friction>
+            <ode>
+              <mu>1</mu>
+              <mu2>1</mu2>
+              <slip1>0.035000000000000003</slip1>
+              <slip2>0</slip2>
+              <fdir1>0 0 1</fdir1>
+            </ode>
+          </friction>
+          <contact>
+            <ode/>
+          </contact>
+        </surface>
+      </collision>
+      <visual name='rr_wheel_link_visual'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://rosbot_xl/meshes/wheel_b.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+    <frame name='antenna_connector_to_antenna_joint' attached_to='antenna_connector_link'>
+      <pose>-0.012999999999999999 0 0.0080000000000000002 0 0.30000000000000032 0</pose>
+    </frame>
+    <frame name='antenna_link' attached_to='antenna_connector_to_antenna_joint'>
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name='cover_to_antenna_connector_joint' attached_to='cover_link'>
+      <pose>-0.155 -0.055 -0.02 -0.39999999999999986 0 0</pose>
+    </frame>
+    <frame name='antenna_connector_link' attached_to='cover_to_antenna_connector_joint'>
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name='body_to_cover_joint' attached_to='body_link'>
+      <pose>0 0 0.083449999999999996 0 0 0</pose>
+    </frame>
+    <frame name='cover_link' attached_to='body_to_cover_joint'>
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name='body_to_imu_joint' attached_to='body_link'>
+      <pose>-0.13689999999999999 -0.0419 0.036999999999999998 0 0 0</pose>
+    </frame>
+    <frame name='imu_link' attached_to='body_to_imu_joint'>
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name='base_to_body_joint' attached_to='base_link'>
+      <pose>0 0 0.048000000000000001 0 0 0</pose>
+    </frame>
+    <frame name='body_link' attached_to='base_to_body_joint'>
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+  </model>
+</sdf>

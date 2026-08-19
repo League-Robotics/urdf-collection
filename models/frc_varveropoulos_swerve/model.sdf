@@ -1,0 +1,607 @@
+<sdf version='1.11'>
+  <model name='swerve_robot'>
+    <link name='base_link'>
+      <inertial>
+        <pose>0.00078641404805914958 0 0.00060998151571164505 0 0 0</pose>
+        <mass>27.050000000000001</mass>
+        <inertia>
+          <ixx>3.8466681853049902</ixx>
+          <ixy>0</ixy>
+          <ixz>-0.0070069491682070249</ixz>
+          <iyy>3.5537608414371529</iyy>
+          <iyz>0</iyz>
+          <izz>2.0247746561321631</izz>
+        </inertia>
+      </inertial>
+      <collision name='base_link_collision'>
+        <pose>0.10000000000000001 0 0.221 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.68000000000000005 0.68000000000000005 0.35999999999999999</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name='base_link_collision_1'>
+        <pose>-0.32000000000000001 0 0.10000000000000001 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.29999999999999999 0.68000000000000005 0.12</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name='base_link_fixed_joint_lump__t265_frame_collision_2'>
+        <pose>0.42544999999999999 0 0.33000000000000002 -1.5707500000000001 1.5707963267948966 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.1016</length>
+            <radius>0.012699999999999999</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name='base_link_visual'>
+        <pose>-0.080000000000000002 -0.52500000000000002 0 1.5707500000000001 5.4935394499534361e-17 1.5707500000000001</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://frc_varveropoulos_swerve/meshes/base.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0 0 1 1</diffuse>
+          <ambient>0 0 1 1</ambient>
+        </material>
+      </visual>
+      <visual name='base_link_fixed_joint_lump__t265_frame_visual_1'>
+        <pose>0.42544999999999999 0 0.33000000000000002 -1.5707500000000001 1.5707963267948966 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.1016</length>
+            <radius>0.012699999999999999</radius>
+          </cylinder>
+        </geometry>
+        <material>
+          <diffuse>1 1 1 0.600000024</diffuse>
+          <ambient>1 1 1 0.600000024</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='base_to_back_left_module' type='revolute'>
+      <pose relative_to='base_link'>-0.33400000000000002 0.28999999999999998 0.028000000000000001 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>back_left_module</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='back_left_module'>
+      <pose relative_to='base_to_back_left_module'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.453592</mass>
+        <inertia>
+          <ixx>0.40000000000000002</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.40000000000000002</iyy>
+          <iyz>0</iyz>
+          <izz>0.20000000000000001</izz>
+        </inertia>
+      </inertial>
+    </link>
+    <joint name='module_to_back_left_wheel' type='revolute'>
+      <pose relative_to='back_left_module'>0 0 0 0 0 0</pose>
+      <parent>back_left_module</parent>
+      <child>back_left_wheel</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='back_left_wheel'>
+      <pose relative_to='module_to_back_left_wheel'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.453592</mass>
+        <inertia>
+          <ixx>0.40000000000000002</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.40000000000000002</iyy>
+          <iyz>0</iyz>
+          <izz>0.20000000000000001</izz>
+        </inertia>
+      </inertial>
+      <collision name='back_left_wheel_collision'>
+        <pose>0 0.012699999999999999 0 -1.5707500000000001 1.5707963267948966 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.025399999999999999</length>
+            <radius>0.076200000000000004</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name='back_left_wheel_visual'>
+        <pose>0 0.012699999999999999 0 -1.5707500000000001 1.5707963267948966 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://frc_varveropoulos_swerve/meshes/wheel.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.37500003 0.37500003 0.37500003 0.899999976</diffuse>
+          <ambient>0.37500003 0.37500003 0.37500003 0.899999976</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='base_to_back_right_module' type='revolute'>
+      <pose relative_to='base_link'>-0.33400000000000002 -0.28999999999999998 0.028000000000000001 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>back_right_module</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='back_right_module'>
+      <pose relative_to='base_to_back_right_module'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.453592</mass>
+        <inertia>
+          <ixx>0.40000000000000002</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.40000000000000002</iyy>
+          <iyz>0</iyz>
+          <izz>0.20000000000000001</izz>
+        </inertia>
+      </inertial>
+    </link>
+    <joint name='module_to_back_right_wheel' type='revolute'>
+      <pose relative_to='back_right_module'>0 0 0 0 0 0</pose>
+      <parent>back_right_module</parent>
+      <child>back_right_wheel</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='back_right_wheel'>
+      <pose relative_to='module_to_back_right_wheel'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.453592</mass>
+        <inertia>
+          <ixx>0.40000000000000002</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.40000000000000002</iyy>
+          <iyz>0</iyz>
+          <izz>0.20000000000000001</izz>
+        </inertia>
+      </inertial>
+      <collision name='back_right_wheel_collision'>
+        <pose>0 -0.012699999999999999 0 -1.5707500000000001 1.5707963267948966 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.025399999999999999</length>
+            <radius>0.076200000000000004</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name='back_right_wheel_visual'>
+        <pose>0 -0.012699999999999999 0 -1.5707500000000001 1.5707963267948966 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://frc_varveropoulos_swerve/meshes/wheel.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.37500003 0.37500003 0.37500003 0.899999976</diffuse>
+          <ambient>0.37500003 0.37500003 0.37500003 0.899999976</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='base_to_front_left_wheel' type='revolute'>
+      <pose relative_to='base_link'>0.315 0.28999999999999998 0.028000000000000001 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>front_left_module</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='front_left_module'>
+      <pose relative_to='base_to_front_left_wheel'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.453592</mass>
+        <inertia>
+          <ixx>0.40000000000000002</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.40000000000000002</iyy>
+          <iyz>0</iyz>
+          <izz>0.20000000000000001</izz>
+        </inertia>
+      </inertial>
+    </link>
+    <joint name='module_to_front_left_wheel' type='revolute'>
+      <pose relative_to='front_left_module'>0 0 0 0 0 0</pose>
+      <parent>front_left_module</parent>
+      <child>front_left_wheel</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='front_left_wheel'>
+      <pose relative_to='module_to_front_left_wheel'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.453592</mass>
+        <inertia>
+          <ixx>0.40000000000000002</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.40000000000000002</iyy>
+          <iyz>0</iyz>
+          <izz>0.20000000000000001</izz>
+        </inertia>
+      </inertial>
+      <collision name='front_left_wheel_collision'>
+        <pose>0 0.012699999999999999 0 -1.5707500000000001 1.5707963267948966 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.025399999999999999</length>
+            <radius>0.076200000000000004</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name='front_left_wheel_visual'>
+        <pose>0 0.012699999999999999 0 -1.5707500000000001 1.5707963267948966 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://frc_varveropoulos_swerve/meshes/wheel.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.37500003 0.37500003 0.37500003 0.899999976</diffuse>
+          <ambient>0.37500003 0.37500003 0.37500003 0.899999976</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='base_to_front_right_module' type='revolute'>
+      <pose relative_to='base_link'>0.315 -0.28999999999999998 0.028000000000000001 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>front_right_module</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='front_right_module'>
+      <pose relative_to='base_to_front_right_module'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.453592</mass>
+        <inertia>
+          <ixx>0.40000000000000002</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.40000000000000002</iyy>
+          <iyz>0</iyz>
+          <izz>0.20000000000000001</izz>
+        </inertia>
+      </inertial>
+    </link>
+    <joint name='module_to_front_right_wheel' type='revolute'>
+      <pose relative_to='front_right_module'>0 0 0 0 0 0</pose>
+      <parent>front_right_module</parent>
+      <child>front_right_wheel</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='front_right_wheel'>
+      <pose relative_to='module_to_front_right_wheel'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.453592</mass>
+        <inertia>
+          <ixx>0.40000000000000002</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.40000000000000002</iyy>
+          <iyz>0</iyz>
+          <izz>0.20000000000000001</izz>
+        </inertia>
+      </inertial>
+      <collision name='front_right_wheel_collision'>
+        <pose>0 -0.012699999999999999 0 -1.5707500000000001 1.5707963267948966 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.025399999999999999</length>
+            <radius>0.076200000000000004</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name='front_right_wheel_visual'>
+        <pose>0 -0.012699999999999999 0 -1.5707500000000001 1.5707963267948966 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://frc_varveropoulos_swerve/meshes/wheel.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.37500003 0.37500003 0.37500003 0.899999976</diffuse>
+          <ambient>0.37500003 0.37500003 0.37500003 0.899999976</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='intake_to_base_link' type='revolute'>
+      <pose relative_to='base_link'>-0.29599999999999999 0 0.20000000000000001 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>intake_link</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='intake_link'>
+      <pose relative_to='intake_to_base_link'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.453592</mass>
+        <inertia>
+          <ixx>0.40000000000000002</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.40000000000000002</iyy>
+          <iyz>0</iyz>
+          <izz>0.20000000000000001</izz>
+        </inertia>
+      </inertial>
+      <collision name='intake_link_collision'>
+        <pose>-0.17000000000000001 0 0.014999999999999999 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.35999999999999999 0.63 0.089999999999999997</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name='intake_link_collision_1'>
+        <pose>-0.29999999999999999 0 -0.029999999999999999 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.10000000000000001 0.63 0.13</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name='intake_link_visual'>
+        <pose>-0.27200000000000002 0.50600000000000001 0.28799999999999998 3.1415926500000002 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://frc_varveropoulos_swerve/meshes/intake.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 1 1 0.600000024</diffuse>
+          <ambient>1 1 1 0.600000024</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='turret_to_base_link' type='revolute'>
+      <pose relative_to='base_link'>0.23200000000000001 0 0.38 0 0 1.5707500000000001</pose>
+      <parent>base_link</parent>
+      <child>turret_link</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='turret_link'>
+      <pose relative_to='turret_to_base_link'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0.034141398101096551 0 0.05996247325488098 0 0 0</pose>
+        <mass>0.95718400000000003</mass>
+        <inertia>
+          <ixx>1.15317187098452</ixx>
+          <ixy>0</ixy>
+          <ixz>0.084567356459585463</ixz>
+          <iyy>1.205190162618655</iyy>
+          <iyz>0</iyz>
+          <izz>0.65201829163413527</izz>
+        </inertia>
+      </inertial>
+      <collision name='turret_link_collision'>
+        <pose>0 0.050000000000000003 0.14999999999999999 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.29999999999999999 0.29999999999999999 0.20000000000000001</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name='turret_link_fixed_joint_lump__d435_link_collision_1'>
+        <pose>0.20000000000000001 0 0.14999999999999999 -1.5706697596797061 1.047197322790087 9.2653553138223019e-05</pose>
+        <geometry>
+          <cylinder>
+            <length>0.1016</length>
+            <radius>0.012699999999999999</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name='turret_link_visual'>
+        <pose>0.23000000000000001 0.12 -0.12 1.5707500000000001 -5.4935394499534361e-17 -1.5707500000000001</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://frc_varveropoulos_swerve/meshes/turret.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 1 1 0.600000024</diffuse>
+          <ambient>1 1 1 0.600000024</ambient>
+        </material>
+      </visual>
+      <visual name='turret_link_fixed_joint_lump__d435_link_visual_1'>
+        <pose>0.20000000000000001 0 0.14999999999999999 -1.5706697596797061 1.047197322790087 9.2653553138223019e-05</pose>
+        <geometry>
+          <cylinder>
+            <length>0.1016</length>
+            <radius>0.012699999999999999</radius>
+          </cylinder>
+        </geometry>
+        <material>
+          <diffuse>1 1 1 0.600000024</diffuse>
+          <ambient>1 1 1 0.600000024</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='hood_to_turret' type='revolute'>
+      <pose relative_to='turret_link'>0.10000000000000001 0 0.11 0 0.48869200000000024 0</pose>
+      <parent>turret_link</parent>
+      <child>hood_link</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='hood_link'>
+      <pose relative_to='hood_to_turret'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>-0.115 0 0.014999999999999999 0 0 0</pose>
+        <mass>0.90718399999999999</mass>
+        <inertia>
+          <ixx>0.60020411640000004</ixx>
+          <ixy>0</ixy>
+          <ixz>0.0015648924000000121</ixz>
+          <iyy>0.81220162480000002</iyy>
+          <iyz>0</iyz>
+          <izz>0.6119975084</izz>
+        </inertia>
+      </inertial>
+      <visual name='hood_link_visual'>
+        <pose>0.222 0.12 -0.14299999999999999 2.0594420000000002 6.5402046490554297e-17 -1.5707500000000001</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://frc_varveropoulos_swerve/meshes/hood.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 1 1 0.600000024</diffuse>
+          <ambient>1 1 1 0.600000024</ambient>
+        </material>
+      </visual>
+    </link>
+    <frame name='base_to_t265_frame' attached_to='base_link'>
+      <pose>0.42544999999999999 0 0.33000000000000002 0 0 0</pose>
+    </frame>
+    <frame name='t265_frame' attached_to='base_to_t265_frame'>
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name='flywheel_to_turret' attached_to='turret_link'>
+      <pose>0.050000000000000003 0 0.11 0 0 0</pose>
+    </frame>
+    <frame name='flywheel_link' attached_to='flywheel_to_turret'>
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name='turret_to_d435_link' attached_to='turret_link'>
+      <pose>0.20000000000000001 0 0.14999999999999999 0 -0.52359900000000004 0</pose>
+    </frame>
+    <frame name='d435_link' attached_to='turret_to_d435_link'>
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name='shoot_angle_to_hood' attached_to='hood_link'>
+      <pose>-0.23000000000000001 0 0.029999999999999999 0 -1.5707500000097818 0</pose>
+    </frame>
+    <frame name='shoot_angle_link' attached_to='shoot_angle_to_hood'>
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+  </model>
+</sdf>

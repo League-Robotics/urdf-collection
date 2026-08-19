@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.11">
+  <model name="ftc_tower">
+    <static>true</static>
+    <link name="link">
+      <pose>0 0 0 1.5707959999999999 0 0</pose>
+      <collision name="collision">
+        <geometry>
+          <mesh>
+            <uri>model://ftc_tower/meshes/collision.stl</uri>
+            <scale>0.025399999999999999 0.025399999999999999 0.025399999999999999</scale>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <material>
+          <ambient>0 0 1 1</ambient>
+          <diffuse>0 0 1 1</diffuse>
+          <specular>0 0 1 1</specular>
+        </material>
+        <geometry>
+          <mesh>
+            <uri>model://ftc_tower/meshes/visual.stl</uri>
+            <scale>0.025399999999999999 0.025399999999999999 0.025399999999999999</scale>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

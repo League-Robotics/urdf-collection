@@ -15,20 +15,35 @@ jobs:
           python-version: '3.12'
 
       # urdf_check.py is stdlib-only by design, so no install step.
-      - name: Validate authored descriptions
-        run: python3 tools/urdf_check.py --tree models/romi_description/
+      # models/ is committed, so there is nothing to fetch first.
+      - name: Validate the authored description
+        run: python3 tools/urdf_check.py --tree src/romi_description/
 
-      - name: Fetch mesh-free upstream descriptions
-        run: ./fetch_models.sh --light
-
-      # Upstream models are expected to produce warnings; the step below only
+      # Converted upstream models are expected to produce warnings; this only
       # fails on hard errors (bad XML, broken trees, missing meshes).
-      - name: Validate fetched descriptions
+      - name: Validate the generated collection
         run: python3 tools/urdf_check.py models/
 
-  shellcheck:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - run: sudo apt-get update && sudo apt-get install -y shellcheck
-      - run: shellcheck -S warning fetch_models.sh docker/entrypoint.sh
+      - name: Catalogue and collection agree
+        run: |
+          python3 - <<'PY'
+          import pathlib, sys
+          sys.path.insert(0, 'tools')
+          import catalog
+          want = {m['slug'] for m in catalog.MODELS}
+          have = {p.name for p in pathlib.Path('models').iterdir() if p.is_dir()}
+          missing, extra = want - have, have - want
+          if missing: print('missing from models/:', ', '.join(sorted(missing)))
+          if extra:   print('not in the catalogue:', ', '.join(sorted(extra)))
+          sys.exit(1 if (missing or extra) else 0)
+          PY
+
+      - name: Every model has the required files
+        run: |
+          fail=0
+          for d in models/*/; do
+            for f in model.config model.sdf UPSTREAM.md; do
+              [ -f "$d$f" ] || { echo "missing $d$f"; fail=1; }
+            done
+          done
+          exit $fail

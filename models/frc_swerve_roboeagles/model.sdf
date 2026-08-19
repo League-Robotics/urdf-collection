@@ -1,0 +1,449 @@
+<sdf version='1.11'>
+  <model name='swerve'>
+    <link name='base_link'>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>19.050879500000001</mass>
+        <inertia>
+          <ixx>0.86634213377893388</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>1.722769636120504</iyy>
+          <iyz>-2.4260616637658339e-16</iyz>
+          <izz>0.86634213377893388</izz>
+        </inertia>
+      </inertial>
+      <collision name='base_link_fixed_joint_lump__swerve_chassis_link_collision'>
+        <pose>0 6.9388939039072284e-18 0.02794 1.5707963267948959 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.73660000000000003 0.055879999999999999 0.73660000000000003</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name='base_link_fixed_joint_lump__swerve_chassis_link_visual'>
+        <pose>0.061605 0.53865999999999992 -0.34976000000000013 1.5707963267948959 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://frc_swerve_roboeagles/meshes/SwerveChassis.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 0 0 1</diffuse>
+          <ambient>1 0 0 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='back_left_axle_joint' type='revolute'>
+      <pose relative_to='base_link'>0.30162499999999998 0.30162499999999998 0.069055999999999951 3.1415926535897931 0 0</pose>
+      <parent>base_link</parent>
+      <child>back_left_axle_link</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <damping>0</damping>
+          <friction>0.10000000000000001</friction>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='back_left_axle_link'>
+      <pose relative_to='back_left_axle_joint'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.23738999999999999</mass>
+        <inertia>
+          <ixx>0.0003625461623249999</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.0003625461623249999</iyy>
+          <iyz>0</iyz>
+          <izz>0.00066765937499999994</izz>
+        </inertia>
+      </inertial>
+      <visual name='back_left_axle_link_visual'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://frc_swerve_roboeagles/meshes/SwerveAxle.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.171568632 0.539215684 0.735294163 1</diffuse>
+          <ambient>0.171568632 0.539215684 0.735294163 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='back_left_wheel_joint' type='revolute'>
+      <pose relative_to='back_left_axle_link'>-0.021999999999999999 0 0.065000000000000002 0 0 0</pose>
+      <parent>back_left_axle_link</parent>
+      <child>back_left_wheel_link</child>
+      <axis>
+        <xyz>1 0 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <damping>0</damping>
+          <friction>0.10000000000000001</friction>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='back_left_wheel_link'>
+      <pose relative_to='back_left_wheel_joint'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 1.5707963267948966 0</pose>
+        <mass>0.23133211000000001</mass>
+        <inertia>
+          <ixx>0.00017722989110402501</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.00017722989110402501</iyy>
+          <iyz>0</iyz>
+          <izz>0.0002984924481752</izz>
+        </inertia>
+      </inertial>
+      <collision name='back_left_wheel_link_collision'>
+        <pose>0.021000000000000001 0 0 0 1.5707963267948966 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.038100000000000002</length>
+            <radius>0.050799999999999998</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name='back_left_wheel_link_visual'>
+        <pose>0 0 0 0 0.7853981633974485 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://frc_swerve_roboeagles/meshes/SwerveWheel.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 1 0 1</diffuse>
+          <ambient>1 1 0 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='back_right_axle_joint' type='revolute'>
+      <pose relative_to='base_link'>-0.30162499999999998 0.30162499999999998 0.069055999999999951 3.1415926535897931 0 0</pose>
+      <parent>base_link</parent>
+      <child>back_right_axle_link</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <damping>0</damping>
+          <friction>0.10000000000000001</friction>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='back_right_axle_link'>
+      <pose relative_to='back_right_axle_joint'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.23738999999999999</mass>
+        <inertia>
+          <ixx>0.0003625461623249999</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.0003625461623249999</iyy>
+          <iyz>0</iyz>
+          <izz>0.00066765937499999994</izz>
+        </inertia>
+      </inertial>
+      <visual name='back_right_axle_link_visual'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://frc_swerve_roboeagles/meshes/SwerveAxle.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.171568632 0.539215684 0.735294163 1</diffuse>
+          <ambient>0.171568632 0.539215684 0.735294163 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='back_right_wheel_joint' type='revolute'>
+      <pose relative_to='back_right_axle_link'>-0.021999999999999999 0 0.065000000000000002 0 0 0</pose>
+      <parent>back_right_axle_link</parent>
+      <child>back_right_wheel_link</child>
+      <axis>
+        <xyz>1 0 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <damping>0</damping>
+          <friction>0.10000000000000001</friction>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='back_right_wheel_link'>
+      <pose relative_to='back_right_wheel_joint'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 1.5707963267948966 0</pose>
+        <mass>0.23133211000000001</mass>
+        <inertia>
+          <ixx>0.00017722989110402501</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.00017722989110402501</iyy>
+          <iyz>0</iyz>
+          <izz>0.0002984924481752</izz>
+        </inertia>
+      </inertial>
+      <collision name='back_right_wheel_link_collision'>
+        <pose>0.021000000000000001 0 0 0 1.5707963267948966 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.038100000000000002</length>
+            <radius>0.050799999999999998</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name='back_right_wheel_link_visual'>
+        <pose>0 0 0 0 0.7853981633974485 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://frc_swerve_roboeagles/meshes/SwerveWheel.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 1 0 1</diffuse>
+          <ambient>1 1 0 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='front_left_axle_joint' type='revolute'>
+      <pose relative_to='base_link'>0.30162499999999998 -0.30162499999999992 0.069056000000000062 3.1415926535897931 0 0</pose>
+      <parent>base_link</parent>
+      <child>front_left_axle_link</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <damping>0</damping>
+          <friction>0.10000000000000001</friction>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='front_left_axle_link'>
+      <pose relative_to='front_left_axle_joint'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.23738999999999999</mass>
+        <inertia>
+          <ixx>0.0003625461623249999</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.0003625461623249999</iyy>
+          <iyz>0</iyz>
+          <izz>0.00066765937499999994</izz>
+        </inertia>
+      </inertial>
+      <visual name='front_left_axle_link_visual'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://frc_swerve_roboeagles/meshes/SwerveAxle.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.171568632 0.539215684 0.735294163 1</diffuse>
+          <ambient>0.171568632 0.539215684 0.735294163 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='front_left_wheel_joint' type='revolute'>
+      <pose relative_to='front_left_axle_link'>-0.021999999999999999 0 0.065000000000000002 0 0 0</pose>
+      <parent>front_left_axle_link</parent>
+      <child>front_left_wheel_link</child>
+      <axis>
+        <xyz>1 0 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <damping>0</damping>
+          <friction>0.10000000000000001</friction>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='front_left_wheel_link'>
+      <pose relative_to='front_left_wheel_joint'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 1.5707963267948966 0</pose>
+        <mass>0.23133211000000001</mass>
+        <inertia>
+          <ixx>0.00017722989110402501</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.00017722989110402501</iyy>
+          <iyz>0</iyz>
+          <izz>0.0002984924481752</izz>
+        </inertia>
+      </inertial>
+      <collision name='front_left_wheel_link_collision'>
+        <pose>0.021000000000000001 0 0 0 1.5707963267948966 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.038100000000000002</length>
+            <radius>0.050799999999999998</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name='front_left_wheel_link_visual'>
+        <pose>0 0 0 0 0.7853981633974485 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://frc_swerve_roboeagles/meshes/SwerveWheel.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 1 0 1</diffuse>
+          <ambient>1 1 0 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='front_right_axle_joint' type='revolute'>
+      <pose relative_to='base_link'>-0.30162499999999998 -0.30162499999999992 0.069056000000000062 3.1415926535897931 0 0</pose>
+      <parent>base_link</parent>
+      <child>front_right_axle_link</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <damping>0</damping>
+          <friction>0.10000000000000001</friction>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='front_right_axle_link'>
+      <pose relative_to='front_right_axle_joint'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.23738999999999999</mass>
+        <inertia>
+          <ixx>0.0003625461623249999</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.0003625461623249999</iyy>
+          <iyz>0</iyz>
+          <izz>0.00066765937499999994</izz>
+        </inertia>
+      </inertial>
+      <visual name='front_right_axle_link_visual'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://frc_swerve_roboeagles/meshes/SwerveAxle.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.171568632 0.539215684 0.735294163 1</diffuse>
+          <ambient>0.171568632 0.539215684 0.735294163 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='front_right_wheel_joint' type='revolute'>
+      <pose relative_to='front_right_axle_link'>-0.021999999999999999 0 0.065000000000000002 0 0 0</pose>
+      <parent>front_right_axle_link</parent>
+      <child>front_right_wheel_link</child>
+      <axis>
+        <xyz>1 0 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <damping>0</damping>
+          <friction>0.10000000000000001</friction>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='front_right_wheel_link'>
+      <pose relative_to='front_right_wheel_joint'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 0 1.5707963267948966 0</pose>
+        <mass>0.23133211000000001</mass>
+        <inertia>
+          <ixx>0.00017722989110402501</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.00017722989110402501</iyy>
+          <iyz>0</iyz>
+          <izz>0.0002984924481752</izz>
+        </inertia>
+      </inertial>
+      <collision name='front_right_wheel_link_collision'>
+        <pose>0.021000000000000001 0 0 0 1.5707963267948966 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.038100000000000002</length>
+            <radius>0.050799999999999998</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name='front_right_wheel_link_visual'>
+        <pose>0 0 0 0 0.7853981633974485 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.001 0.001 0.001</scale>
+            <uri>model://frc_swerve_roboeagles/meshes/SwerveWheel.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 1 0 1</diffuse>
+          <ambient>1 1 0 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <frame name='swerve_chassis_joint' attached_to='base_link'>
+      <pose>0 0 0 1.5707963267948959 0 0</pose>
+    </frame>
+    <frame name='swerve_chassis_link' attached_to='swerve_chassis_joint'>
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+  </model>
+</sdf>

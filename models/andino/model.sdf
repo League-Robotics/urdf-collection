@@ -1,0 +1,345 @@
+<sdf version='1.11'>
+  <model name='andino'>
+    <link name='base_link'>
+      <inertial>
+        <pose>-0.0044834545454545431 1.6952600939196759e-19 0.0020398181818181808 0 0 0</pose>
+        <mass>3.2999999999999998</mass>
+        <inertia>
+          <ixx>0.0037351610576242429</ixx>
+          <ixy>-2.5082051193579168e-21</ixy>
+          <ixz>-0.0014026222897272731</ixz>
+          <iyy>0.01169917373110909</iyy>
+          <iyz>1.1411473796210909e-21</iyz>
+          <izz>0.012670250409884849</izz>
+        </inertia>
+      </inertial>
+      <collision name='base_link_collision'>
+        <pose>-0.02 0 0.025000000000000001 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.25 0.10000000000000001 0.050000000000000003</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name='base_link_fixed_joint_lump__battery_base_link_collision_1'>
+        <pose>-0.02 0 0.02325 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.109067 0.10000000000000001 0.0465</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name='base_link_fixed_joint_lump__camera_link_collision_2'>
+        <pose>0.098000000000000004 0 0.025000000000000001 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.02 0.02 0.02</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name='base_link_fixed_joint_lump__caster_link_collision_3'>
+        <pose>-0.075399999999999995 0 -0.013747000000000001 0 0 0</pose>
+        <geometry>
+          <sphere>
+            <radius>0.010747</radius>
+          </sphere>
+        </geometry>
+      </collision>
+      <collision name='base_link_fixed_joint_lump__left_motor_collision_4'>
+        <pose>0.032223000000000002 0.038279000000000001 0.011253000000000001 1.5707963267948959 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.070000000000000007 0.022499999999999999 0.018800000000000001</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name='base_link_fixed_joint_lump__lidar_base_link_collision_5'>
+        <pose>-0.02 0 0.025000000000000001 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.112 0.10000000000000001 0.050000000000000003</size>
+          </box>
+        </geometry>
+      </collision>
+      <collision name='base_link_fixed_joint_lump__rplidar_laser_link_collision_6'>
+        <pose>0.066600000000000006 0 0.084807999999999995 0 0 3.1415926535897931</pose>
+        <geometry>
+          <cylinder>
+            <length>0.01</length>
+            <radius>0.014999999999999999</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <collision name='base_link_fixed_joint_lump__right_motor_collision_7'>
+        <pose>0.032223000000000002 -0.038279000000000001 0.011253000000000001 -1.570796326794897 1.2246467991473527e-16 -3.1415926535897931</pose>
+        <geometry>
+          <box>
+            <size>0.070000000000000007 0.022499999999999999 0.018800000000000001</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name='base_link_visual'>
+        <pose>0 0 0 0 0 3.1415926535897931</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://andino/meshes/base_chassis.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0 0 1 1</diffuse>
+          <ambient>0 0 1 1</ambient>
+        </material>
+      </visual>
+      <visual name='base_link_fixed_joint_lump__battery_base_link_visual_1'>
+        <pose>0.035000000000000003 0 0.081500000000000003 3.1415926535897931 1.224646799147353e-16 3.1415926535897931</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://andino/meshes/battery_chassis.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0 0 1 1</diffuse>
+          <ambient>0 0 1 1</ambient>
+        </material>
+      </visual>
+      <visual name='base_link_fixed_joint_lump__camera_link_visual_2'>
+        <pose>0.098000000000000004 0 0.025000000000000001 1.5707963267948959 5.5511151231257827e-17 -1.5707963267948959</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://andino/meshes/camera_mount.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0 0 1 1</diffuse>
+          <ambient>0 0 1 1</ambient>
+        </material>
+      </visual>
+      <visual name='base_link_fixed_joint_lump__caster_link_visual_3'>
+        <pose>-0.075399999999999995 0 -0.0030000000000000001 3.1415926535897931 1.0033023363942468e-32 1.5707963267948959</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://andino/meshes/caster_wheel.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.987500012 1 1 1</diffuse>
+          <ambient>0.987500012 1 1 1</ambient>
+        </material>
+      </visual>
+      <visual name='base_link_fixed_joint_lump__left_motor_visual_4'>
+        <pose>0.032223000000000002 0.038279000000000001 0.011253000000000001 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://andino/meshes/motor.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0 0.625 1 1</diffuse>
+          <ambient>0 0.625 1 1</ambient>
+        </material>
+      </visual>
+      <visual name='base_link_fixed_joint_lump__lidar_base_link_visual_5'>
+        <pose>0.062066999999999997 0 0.080000000000000002 3.1415926535897931 1.224646799147353e-16 3.1415926535897931</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://andino/meshes/lidar_chassis.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0 0 1 1</diffuse>
+          <ambient>0 0 1 1</ambient>
+        </material>
+      </visual>
+      <visual name='base_link_fixed_joint_lump__rplidar_laser_link_visual_6'>
+        <pose>0.066600000000000006 0 0.084807999999999995 0 0 -2.4492935982947059e-16</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://andino/meshes/rplidar-a1.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.37500003 0.37500003 0.37500003 1</diffuse>
+          <ambient>0.37500003 0.37500003 0.37500003 1</ambient>
+        </material>
+      </visual>
+      <visual name='base_link_fixed_joint_lump__right_motor_visual_7'>
+        <pose>0.032223000000000002 -0.038279000000000001 0.011253000000000001 -3.1415926535897931 -1.224646799147353e-16 -1.224646799147353e-16</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://andino/meshes/motor.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0 0.625 1 1</diffuse>
+          <ambient>0 0.625 1 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='left_wheel_joint' type='revolute'>
+      <pose relative_to='base_link'>0.048661000000000003 0.064000000000000001 0.011253000000000001 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>left_wheel</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <damping>0.01</damping>
+          <friction>0</friction>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='left_wheel'>
+      <pose relative_to='left_wheel_joint'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 1.5707963267948959 0 0</pose>
+        <mass>0.032000000000000001</mass>
+        <inertia>
+          <ixx>1.043154666666667e-05</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>1.043154666666667e-05</iyy>
+          <iyz>0</iyz>
+          <izz>1.752976e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name='left_wheel_collision'>
+        <pose>0 0 0 1.5707963267948959 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.025000000000000001</length>
+            <radius>0.033099999999999997</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name='left_wheel_visual'>
+        <pose>0 0 0 1.5707963267948959 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://andino/meshes/wheel.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.37500003 0.37500003 0.37500003 1</diffuse>
+          <ambient>0.37500003 0.37500003 0.37500003 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='right_wheel_joint' type='revolute'>
+      <pose relative_to='base_link'>0.048661000000000003 -0.064000000000000001 0.011253000000000001 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>right_wheel</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-inf</lower>
+          <upper>inf</upper>
+        </limit>
+        <dynamics>
+          <damping>0.01</damping>
+          <friction>0</friction>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='right_wheel'>
+      <pose relative_to='right_wheel_joint'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0 0 0 1.5707963267948959 0 0</pose>
+        <mass>0.032000000000000001</mass>
+        <inertia>
+          <ixx>1.043154666666667e-05</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>1.043154666666667e-05</iyy>
+          <iyz>0</iyz>
+          <izz>1.752976e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name='right_wheel_collision'>
+        <pose>0 0 0 1.5707963267948959 0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.025000000000000001</length>
+            <radius>0.033099999999999997</radius>
+          </cylinder>
+        </geometry>
+      </collision>
+      <visual name='right_wheel_visual'>
+        <pose>0 0 0 1.5707963267948959 -3.7109275873535113e-33 -3.1415926535897931</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://andino/meshes/wheel.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.37500003 0.37500003 0.37500003 1</diffuse>
+          <ambient>0.37500003 0.37500003 0.37500003 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <frame name='base_footprint_joint' attached_to='base_link'>
+      <pose>0 0 -0.033099999999999997 0 0 0</pose>
+    </frame>
+    <frame name='base_footprint' attached_to='base_footprint_joint'>
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name='battery_base_joint' attached_to='base_link'>
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name='battery_base_link' attached_to='battery_base_joint'>
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name='camera_joint' attached_to='base_link'>
+      <pose>0.098000000000000004 0 0.025000000000000001 0 0 0</pose>
+    </frame>
+    <frame name='camera_link' attached_to='camera_joint'>
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name='caster_base_joint' attached_to='base_link'>
+      <pose>-0.075399999999999995 0 -0.0030000000000000001 0 0 0</pose>
+    </frame>
+    <frame name='caster_link' attached_to='caster_base_joint'>
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name='left_motor_joint' attached_to='base_link'>
+      <pose>0.032223000000000002 0.038279000000000001 0.011253000000000001 0 0 0</pose>
+    </frame>
+    <frame name='left_motor' attached_to='left_motor_joint'>
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name='rplidar_laser_joint' attached_to='lidar_base_link'>
+      <pose>0.066600000000000006 0 0.084807999999999995 0 0 3.1415926535897931</pose>
+    </frame>
+    <frame name='rplidar_laser_link' attached_to='rplidar_laser_joint'>
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name='lidar_base_joint' attached_to='base_link'>
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name='lidar_base_link' attached_to='lidar_base_joint'>
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+    <frame name='right_motor_joint' attached_to='base_link'>
+      <pose>0.032223000000000002 -0.038279000000000001 0.011253000000000001 3.1415926535897931 1.224646799147353e-16 3.1415926535897931</pose>
+    </frame>
+    <frame name='right_motor' attached_to='right_motor_joint'>
+      <pose>0 0 0 0 0 0</pose>
+    </frame>
+  </model>
+</sdf>
