@@ -1,15 +1,29 @@
 # Robot model collection
 
-Thirty robot and field models, converted into one uniform Gazebo model database.
-Every directory under `models/` is a spawnable model — `model.config`,
-`model.sdf`, `meshes/` — addressable as `model://<name>`.
+Thirty robot and field models, converted into one uniform Gazebo model database
+and grouped by how usable each one actually is. Every model is a directory —
+`model.config`, `model.sdf`, `meshes/` — addressable as `model://<name>`.
+
+```
+models/
+  1-drives/           5   spawn and drive, nothing to edit
+  2-needs-plugin/     9   one generated DiffDrive block away from driving
+  3-needs-work/       8   missing caster, swerve, unreadable geometry, dead plugins
+  4-geometry-only/    8   fields and game pieces (correct), plus 2 dead-plugin robots
+```
+
+Each tier directory has a `README.md` naming its models and what is wrong with
+them. Start with [`models/1-drives`](models/1-drives/README.md).
+
+**Gazebo scans the directories on `GZ_SIM_RESOURCE_PATH` one level deep — it
+does not recurse.** So `models/` alone resolves nothing now; list the tiers:
 
 ```bash
-export GZ_SIM_RESOURCE_PATH=$PWD/models
+export GZ_SIM_RESOURCE_PATH=$(printf '%s:' "$PWD"/models/*/ | sed 's/:$//')
 gz sim -r empty.sdf                          # then drag a model in from the GUI
 ```
 
-or in a world file:
+Model names are unchanged, so nothing that already referenced one needs editing:
 
 ```xml
 <include><uri>model://turtlebot4_standard</uri></include>
@@ -24,7 +38,7 @@ Nothing to fetch, nothing to build. `models/` is committed.
 Every model is the same shape, so tooling can walk the collection blind:
 
 ```
-models/turtlebot4_standard/
+models/3-needs-work/turtlebot4_standard/
   model.config      Gazebo model metadata: name, SDF version, description
   model.sdf         ready to spawn; meshes referenced as model://<name>/meshes/...
   urdf/             the expanded URDF the SDF was converted from

@@ -29,6 +29,41 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 MODELS = REPO / "models"
 
+# ── Tiered layout ────────────────────────────────────────────────────────────
+# models/ is grouped by how usable each model is (1-drives, 2-needs-plugin,
+# 3-needs-work, 4-geometry-only), so a model sits one level below models/
+# rather than directly in it. Both layouts are accepted so this keeps working
+# if the grouping is ever flattened again.
+
+def model_dir(slug):
+    """Directory holding <slug>, searched flat first then one level down."""
+    if (MODELS / slug / "model.sdf").is_file():
+        return MODELS / slug
+    for tier in sorted(p for p in MODELS.iterdir() if p.is_dir()):
+        if (tier / slug / "model.sdf").is_file():
+            return tier / slug
+    return MODELS / slug          # let the caller report it as missing
+
+
+def all_slugs():
+    """Every model in the collection, whichever layout is on disk."""
+    found = {p.parent.name for p in MODELS.glob("*/model.sdf")}
+    found |= {p.parent.name for p in MODELS.glob("*/*/model.sdf")}
+    return sorted(found)
+
+
+def resource_path():
+    """GZ_SIM_RESOURCE_PATH covering every tier.
+
+    Gazebo resolves model://<name> by scanning the directories on this path,
+    one level deep only -- it does NOT recurse. With the tiered layout, models/
+    alone resolves nothing, so every tier directory has to be listed.
+    """
+    dirs = [MODELS] + [p for p in sorted(MODELS.iterdir()) if p.is_dir()]
+    return ":".join(str(d) for d in dirs)
+
+
+
 # Physics only. The rendering-side systems (Sensors, SceneBroadcaster) need a
 # render engine that does not exist headless, and their failures say nothing
 # about the model — they were the entire reason an earlier version of this
@@ -83,12 +118,12 @@ BENIGN = re.compile(
 
 
 def smoke(slug: str, iterations: int, timeout: int) -> tuple[bool, list[str]]:
-    d = MODELS / slug
+    d = model_dir(slug)
     if not (d / "model.sdf").is_file():
-        return False, [f"no model.sdf in models/{slug}"]
+        return False, [f"no model.sdf for {slug}"], []
 
     env = dict(os.environ)
-    env["GZ_SIM_RESOURCE_PATH"] = str(MODELS)
+    env["GZ_SIM_RESOURCE_PATH"] = resource_path()
     # headless, software-only: this runs in CI and over ssh
     env["GZ_SIM_SYSTEM_PLUGIN_PATH"] = env.get("GZ_SIM_SYSTEM_PLUGIN_PATH", "")
     env.setdefault("LIBGL_ALWAYS_SOFTWARE", "1")
@@ -103,7 +138,7 @@ def smoke(slug: str, iterations: int, timeout: int) -> tuple[bool, list[str]]:
                  "-v", "2", str(world)],
                 capture_output=True, text=True, env=env, timeout=timeout)
         except subprocess.TimeoutExpired:
-            return False, [f"timed out after {timeout}s"]
+            return False, [f"timed out after {timeout}s"], []
 
     out = (r.stdout or "") + (r.stderr or "")
     problems, missing = [], []
@@ -145,7 +180,7 @@ def main() -> int:
         print("gz not on PATH — install Gazebo Sim (Harmonic or later)")
         return 1
 
-    slugs = args.models or sorted(p.name for p in MODELS.iterdir() if p.is_dir())
+    slugs = args.models or all_slugs()
     failed, degraded = [], []
     for slug in slugs:
         ok, problems, missing = smoke(slug, args.iterations, args.timeout)
