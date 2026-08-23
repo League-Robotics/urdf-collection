@@ -1,0 +1,160 @@
+#!/bin/bash
+# sim-up <world-file> <model-name> [diff|holonomic]
+#
+#   sim-up /opt/gazebo/worlds/fleet_romi.sdf    romi               diff
+#   sim-up /opt/gazebo/worlds/fleet_mecanum.sdf linorobot2_mecanum holonomic
+#
+# Every non-obvious line here is a bug that cost real debugging time:
+#
+#  1. `gz sim` is a WRAPPER. The processes are gz-sim-main and gz-sim-gui-client,
+#     so `pkill -f "gz sim"` matches NOTHING and you silently accumulate servers
+#     that all answer the same gz-transport topics, making spawns and pose reads
+#     nondeterministic.
+#  2. Everything runs as `ros`. gz-transport does not cross Unix accounts here:
+#     a bridge running as `ansible` publishes into a namespace the ros-owned
+#     simulator never sees, and the joystick dies silently at the bridge.
+#  3. Those processes are ros-owned, so kills need sudo or they fail SILENTLY.
+#  4. The ROS side is /sim/cmd_vel, never bare /cmd_vel -- the fleet's real
+#     robots consume /cmd_vel on domain 42 (see the 2026-08-22 incident).
+#  5. Camera FOLLOW alone does NOT move the camera; it keeps whatever pose the
+#     default view had. /gui/move_to first, then FOLLOW.
+#  6. Gazebo ignores <width>/<height> from gui.config for the window, so the
+#     window is maximised with wmctrl instead.
+
+WORLD=${1:-/opt/gazebo/worlds/fleet_romi.sdf}
+MODEL=${2:-romi_tank}
+MODE=${3:-diff}
+# The world name INSIDE the SDF, which is what gz topics and services are keyed
+# on -- not the filename. Needed for the wrench topics below; an empty value
+# yields "/world//wrench/..." and the bridge aborts on the malformed remap.
+WORLD_NAME=$(grep -m1 -oE "<world name=['\"][^'\"]+" "$WORLD" | sed "s/.*['\"]//")
+export DISPLAY=:1 XAUTHORITY=/home/ros/.Xauthority
+
+# The gz topic the model's own drive plugin subscribes to, read from the model
+# rather than assumed -- romi declares <topic>/cmd_vel</topic>, the linorobots
+# declare a bare `cmd_vel`, and a wrong guess is a robot that never moves.
+SDF=$(ls /opt/gazebo/models/*/"$MODEL"/model.sdf 2>/dev/null | head -1)
+# Take the <topic> from inside the DRIVE plugin block only. Grepping the first
+# <topic> in the file picks up the IMU sensor instead, and the bridge then
+# publishes velocity commands at /imu while the robot sits there.
+GZ_TOPIC=$(awk '/<plugin[^>]*(diff-drive|mecanum-drive|ackermann-steering)-system/,/<\/plugin>/' "$SDF" 2>/dev/null \
+           | grep -m1 -oE '<topic>[^<]+</topic>' | sed 's|</\?topic>||g')
+GZ_TOPIC=${GZ_TOPIC:-/cmd_vel}
+[ "${GZ_TOPIC#/}" = "$GZ_TOPIC" ] && GZ_TOPIC="/$GZ_TOPIC"
+
+echo "== teardown (sudo: ros-owned) =="
+# Match the bridge by EXECUTABLE, not by topic: the topic moved into a
+# --ros-args remap, so a pattern naming /sim/cmd_vel stopped matching and
+# bridges quietly accumulated, each forwarding the same command again.
+for pat in 'gz-sim-main' 'gz-sim-gui-client' 'ros_gz_bridge/parameter_bridge' 'ros2 run ros_gz_bridge' 'teleop_twist_joy' 'sim_boost.py' 'enemy_ai.py'; do
+  for p in $(pgrep -f "$pat"); do sudo kill -9 "$p" 2>/dev/null; done
+done
+sleep 3
+echo "   surviving gz: $(pgrep -cf 'gz-sim-main|gz-sim-gui-client')"
+
+echo "== simulator (server + GUI, one process, as ros on :1) =="
+sudo -u ros env HOME=/home/ros USER=ros LOGNAME=ros \
+  DISPLAY=:1 XAUTHORITY=/home/ros/.Xauthority ROS_DOMAIN_ID=42 \
+  setsid nohup bash -lc "
+    source /opt/ros/lyrical/setup.bash; source /etc/profile.d/gazebo_env.sh
+    exec vglrun -d egl0 gz sim -r -v 2 '$WORLD'
+  " > /tmp/sim.log 2>&1 < /dev/null &
+for i in $(seq 1 30); do sleep 2; pgrep -f gz-sim-gui-client >/dev/null && break; done
+echo "   server: $(pgrep -cf gz-sim-main)  gui: $(pgrep -cf gz-sim-gui-client)"
+
+echo "== bridge (cmd_vel + wrenches + imu + spawn/remove) =="
+# One bridge process carrying four topics. Each spec names ONE topic used for
+# both sides, and the --ros-args remaps move only the ROS side -- hence the
+# paired -r for every entry.
+sudo -u ros env HOME=/home/ros USER=ros LOGNAME=ros ROS_DOMAIN_ID=42 \
+  setsid nohup bash -lc "
+    source /opt/ros/lyrical/setup.bash; source /etc/profile.d/gazebo_env.sh
+    exec ros2 run ros_gz_bridge parameter_bridge \
+      '$GZ_TOPIC@geometry_msgs/msg/Twist]gz.msgs.Twist' \
+      '/world/$WORLD_NAME/wrench/persistent@ros_gz_interfaces/msg/EntityWrench]gz.msgs.EntityWrench' \
+      '/world/$WORLD_NAME/wrench/clear@ros_gz_interfaces/msg/Entity]gz.msgs.Entity' \
+      '/odom@nav_msgs/msg/Odometry[gz.msgs.Odometry' \
+      '/imu@sensor_msgs/msg/Imu[gz.msgs.IMU' \
+      '/model/$MODEL/pose@geometry_msgs/msg/Pose[gz.msgs.Pose' \
+      '/model/romi_tank_red/pose@geometry_msgs/msg/Pose[gz.msgs.Pose' \
+      '/enemy/cmd_vel@geometry_msgs/msg/Twist]gz.msgs.Twist' \
+      '/world/$WORLD_NAME/create@ros_gz_interfaces/srv/SpawnEntity' \
+      '/world/$WORLD_NAME/remove@ros_gz_interfaces/srv/DeleteEntity' \
+      --ros-args \
+        -r '$GZ_TOPIC':=/sim/cmd_vel \
+        -r '/world/$WORLD_NAME/wrench/persistent':=/sim/wrench_persistent \
+        -r '/world/$WORLD_NAME/wrench/clear':=/sim/wrench_clear \
+        -r /odom:=/sim/odom \
+        -r /imu:=/sim/imu \
+        -r '/model/$MODEL/pose':=/sim/tank_pose \
+        -r /model/romi_tank_red/pose:=/sim/enemy_pose \
+        -r /enemy/cmd_vel:=/sim/enemy_cmd_vel \
+        -r '/world/$WORLD_NAME/create':=/sim/spawn \
+        -r '/world/$WORLD_NAME/remove':=/sim/remove
+  " > /tmp/bridge.log 2>&1 < /dev/null &
+sleep 7
+echo "   bridge: $(pgrep -cf 'lib/ros_gz_bridge/parameter_bridge')"
+
+echo "== boost thrusters (LB = up, RB = forward) =="
+for p in $(pgrep -f 'sim_boost.py'); do sudo kill -9 "$p" 2>/dev/null; done
+sudo -u ros env HOME=/home/ros USER=ros LOGNAME=ros ROS_DOMAIN_ID=42 \
+  setsid nohup bash -lc "
+    source /opt/ros/lyrical/setup.bash
+    exec python3 /opt/gazebo/sim_boost.py --ros-args -p model:=$MODEL
+  " > /tmp/boost.log 2>&1 < /dev/null &
+sleep 5
+echo "   sim_boost: $(pgrep -cf sim_boost.py)"
+
+echo "== teleop ($MODE) =="
+if [ "$MODE" = holonomic ]; then
+  sudo systemctl stop diffdrive-teleop.service 2>/dev/null
+  sudo -u ros env HOME=/home/ros USER=ros LOGNAME=ros ROS_DOMAIN_ID=42 \
+    setsid nohup bash -lc '
+      source /opt/ros/lyrical/setup.bash
+      exec ros2 run teleop_twist_joy teleop_node --ros-args \
+        -r /joy:=/buzzkill/joy/joystick0 -r /cmd_vel:=/sim/cmd_vel \
+        -p require_enable_button:=false -p publish_stamped_twist:=false \
+        -p axis_linear.x:=1  -p scale_linear.x:=0.6 \
+        -p axis_linear.y:=0  -p scale_linear.y:=0.6 \
+        -p axis_angular.yaw:=3 -p scale_angular.yaw:=1.5
+    ' > /tmp/teleop.log 2>&1 < /dev/null &
+  sleep 8
+  echo "   teleop_twist_joy: $(pgrep -cf teleop_twist_joy)"
+else
+  sudo pkill -f teleop_twist_joy 2>/dev/null
+  sudo systemctl restart diffdrive-teleop.service
+  sleep 4
+  echo "   diffdrive-teleop: $(systemctl is-active diffdrive-teleop.service)"
+fi
+
+echo "== enemy tank AI =="
+for p in $(pgrep -f 'enemy_ai.py'); do sudo kill -9 "$p" 2>/dev/null; done
+sudo -u ros env HOME=/home/ros USER=ros LOGNAME=ros ROS_DOMAIN_ID=42 \
+  setsid nohup bash -lc "
+    source /opt/ros/lyrical/setup.bash
+    exec python3 /opt/gazebo/enemy_ai.py --ros-args -p target:=$MODEL
+  " > /tmp/enemy.log 2>&1 < /dev/null &
+sleep 5
+echo "   enemy_ai: $(pgrep -cf enemy_ai.py)"
+
+echo "== window + camera =="
+# ALL of this must run as ros: only that account can read /home/ros/.Xauthority,
+# so wmctrl invoked as `ansible` fails SILENTLY and the window stays at its
+# default ~1000px while the script still reports success.
+sudo -u ros env DISPLAY=:1 XAUTHORITY=/home/ros/.Xauthority bash -lc "
+  wmctrl -r 'Gazebo Sim' -b add,maximized_vert,maximized_horz 2>/dev/null
+  sleep 2
+  source /opt/ros/lyrical/setup.bash; source /etc/profile.d/gazebo_env.sh
+  export ROS_DOMAIN_ID=42
+  # move_to first: FOLLOW alone leaves the camera at the default far viewpoint.
+  timeout 10 gz service -s /gui/move_to --reqtype gz.msgs.StringMsg \
+    --reptype gz.msgs.Boolean --timeout 5000 --req 'data: \"$MODEL\"' >/dev/null 2>&1
+  sleep 2
+  # Jetty: tracking is a /gui/track TOPIC, not a service. mode 2 = FOLLOW, whose
+  # offset is in the ROBOT frame, so the camera swings round as it turns.
+  timeout 10 gz topic -t /gui/track -m gz.msgs.CameraTrack -p \
+    'track_mode: 2, follow_target: {name: \"$MODEL\"}, follow_offset: {x: -1.2, y: 0.0, z: 0.5}, follow_pgain: 0.05' >/dev/null 2>&1
+  sleep 2
+  echo \"   camera: \$(timeout 6 gz topic -e -t /gui/currently_tracked -n 1 2>/dev/null | grep track_mode)\"
+  echo \"   models: \$(timeout 15 gz model --list 2>/dev/null | grep -E '^\s+- ' | tr -d ' -' | tr '\n' ' ')\"
+"

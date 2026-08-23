@@ -1,0 +1,4567 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="robot_assembly_simplified">
+  <link name="extender_side">
+    <visual>
+      <origin xyz="0 -2.91619e-19 -0.009525" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_196__ID_Custom_Spacer__0_375__OD_0_375__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -5.83238e-19 -0.00635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Hex_Bore_Custom_Spacer__0_75__OD_0_25__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.66675 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_3_8__Rounded_Hex__26_25__L__10_25mm_OD_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -1.23646e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_10_32_Nylon_Insert_Locknut.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.882353_0.905882_0.925490_0.000000_0.000000">
+        <color rgba="0.882353 0.905882 0.92549 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-2.77214e-19 -4.44903e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_10_32_x_3_8__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -3.40222e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_10_Washer__7_16__OD__0_03__WD__Stainless_Steel__Black_Oxide_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.100883 -0.233363 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Extender_Front_Pannel.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.384314_0.384314_0.384314_0.000000_0.800000">
+        <color rgba="0.384314 0.384314 0.384314 0.2" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.009525 -0.101205 -0.3683" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Extender_Side.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.384314_0.384314_0.384314_0.000000_0.800000">
+        <color rgba="0.384314 0.384314 0.384314 0.2" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.009525 0.282575 -0.397143" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Extender_Side.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.384314_0.384314_0.384314_0.000000_0.800000">
+        <color rgba="0.384314 0.384314 0.384314 0.2" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0508 0.0127 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Hopper_Front_L_Bracket_Left.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0.028575 -0.009525" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Hopper_Front_L_Bracket_Right.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="1.3263974" />
+      <origin xyz="0.113017 -0.0643128 -0.0527744" rpy="0 0 0" />
+      <inertia ixx="0.019014824" ixy="9.31816e-15" ixz="-7.71378e-15" iyy="0.021758946" iyz="-0.0015913805" izz="0.032208554" />
+    </inertial>
+  </link>
+  <link name="shooter_assembly">
+    <visual>
+      <origin xyz="0 -2.91619e-19 -0.01016" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_196__ID_Custom_Spacer__0_375__OD_0_4__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -1.56308e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_196__ID_Custom_Spacer__0_375__OD_7_75__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -1.56308e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_196__ID_Custom_Spacer__0_375__OD_7_75__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -1.56308e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_196__ID_Custom_Spacer__0_375__OD_7_75__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-4.47372e-05 0.0047625 0.000235902" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_12t_Steel_Sprocket___25__1_2__Rounded_Hex_Bore__Double_Hub_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0047625 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_12t_Steel_Sprocket___25__1_2__Rounded_Hex_Bore__Double_Hub_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -5.83238e-19 -0.009525" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Hex_Bore_Custom_Spacer__0_75__OD_0_375__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Hex_Bore_Custom_Spacer__0_75__OD_0_41__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -5.83238e-19 -0.01355" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Hex_Bore_Custom_Spacer__0_75__OD_0_533__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -5.83238e-19 -0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Hex_Bore_Custom_Spacer__0_75__OD_0_5__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Hex_Bore_Custom_Spacer__0_75__OD_0_5__L__1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Hex_Bore_Custom_Spacer__0_75__OD_1_25__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -5.83238e-19 -0.03175" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Hex_Bore_Custom_Spacer__0_75__OD_1_25__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.19685 -1.23646e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__7_75__L__13_75mm_OD_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -1.23646e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__7_75__L__13_75mm_OD_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.2286 -1.23646e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__9__L__13_75mm_OD_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0047625 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_22t_Aluminum_Sprocket___25__1_2__Hex_Bore__Double_Hub_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.10795 0.0015875 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Hard_Stop.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="2.32114e-34 0 1.48691e-18" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Kraken_X44_Brushless_Motor.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.277813 0.06985 0.00422144" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_66.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.265113 0.0762 0.0105714" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_66.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.258763 0.0662785 0.17351" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Shooter_Right.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.102552 0.06985 0.00422144" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/WCP_0604_001_Rev1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.098425 0.0662785 0.246154" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/WCP_0604_006_Rev1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.031241" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/WCP_0940.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.227076 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/WCP_1372_002_Rev1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0.0150813 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/WCP_1372_003_Rev1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="1.1461994" />
+      <origin xyz="0.00360205 0.0116973 0.0103366" rpy="0 0 0" />
+      <inertia ixx="0.0083291976" ixy="9.0934156e-12" ixz="-4.5986133e-09" iyy="0.0071627562" iyz="0.00012464668" izz="0.0040215871" />
+    </inertial>
+  </link>
+  <link name="chassis_frame">
+    <visual>
+      <origin xyz="0 0 -2.91619e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_196__ID_x_0_375__OD_Aluminum_Round_Tube__0_4__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0381 -2.91619e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_196__ID_x_0_375__OD_Aluminum_Round_Tube__1_5__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0381 -2.91619e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_196__ID_x_0_375__OD_Aluminum_Round_Tube__1_5__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0381 -2.91619e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_196__ID_x_0_375__OD_Aluminum_Round_Tube__1_5__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0381 -2.91619e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_196__ID_x_0_375__OD_Aluminum_Round_Tube__1_5__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -1.5242e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_196__ID_x_0_375__OD_Aluminum_Round_Tube__3__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -2.91619e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_196__ID_x_0_375__OD_Aluminum_Round_Tube__3__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -1.5242e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_196__ID_x_0_375__OD_Aluminum_Round_Tube__3__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -2.91619e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_196__ID_x_0_375__OD_Aluminum_Round_Tube__3__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -1.5242e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_196__ID_x_0_375__OD_Aluminum_Round_Tube__3__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -2.91619e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_196__ID_x_0_375__OD_Aluminum_Round_Tube__3__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -2.91619e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_203__ID_Custom_Spacer__0_375__OD_0_437__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="2.68417e-19 -3.49385e-19 -0.0111125" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_203__ID_Custom_Spacer__0_375__OD_0_437__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -1.61849e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_203__ID_Custom_Spacer__0_375__OD_1_346__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -1.61849e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_203__ID_Custom_Spacer__0_375__OD_1_346__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -1.61849e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_203__ID_Custom_Spacer__0_375__OD_1_346__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -2.91619e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_203__ID_Custom_Spacer__0_375__OD_1_346__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.028321 -0.013335 -8.67362e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_120A_Main_Breaker.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.294118_0.294118_0.294118_0.000000_0.000000">
+        <color rgba="0.294118 0.294118 0.294118 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="3.26134e-11 0.0047625 0.000265416" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_12t_Steel_Sprocket___25__8mm_SplineXS_Bore__Double_Hub_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="1.97366e-18 0.0047625 -3.1225e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_12t_Steel_Sprocket___25__8mm_SplineXS_Bore__Double_Hub_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="4.33681e-18 -0.0127 -0.0015875" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_15_Degree_Bracket.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.647059_0.647059_0.647059_0.000000_0.000000">
+        <color rgba="0.647059 0.647059 0.647059 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="4.33681e-18 -0.0127 -0.0015875" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_15_Degree_Bracket.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.647059_0.647059_0.647059_0.000000_0.000000">
+        <color rgba="0.647059 0.647059 0.647059 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="4.33681e-18 0.0127 -0.0015875" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_15_Degree_Bracket.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.647059_0.647059_0.647059_0.000000_0.000000">
+        <color rgba="0.647059 0.647059 0.647059 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="4.33681e-18 0.0127 -0.0015875" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_15_Degree_Bracket.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.647059_0.647059_0.647059_0.000000_0.000000">
+        <color rgba="0.647059 0.647059 0.647059 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0174625 0.0119063 0.00766139" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1863A21_Nonmarring_Strikeless_Draw_Latch.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.713725_0.760784_0.800000_0.000000_0.000000">
+        <color rgba="0.713726 0.760784 0.8 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.009271 0.00842816 0.0194456" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1863A21_Nonmarring_Strikeless_Draw_Latch_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.713725_0.760784_0.800000_0.000000_0.000000">
+        <color rgba="0.713726 0.760784 0.8 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0115416 0.00333178 0.00730415" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1863A21_Nonmarring_Strikeless_Draw_Latch_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.713725_0.760784_0.800000_0.000000_0.000000">
+        <color rgba="0.713726 0.760784 0.8 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.009271 0.00842816 0.0194456" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1863A21_Nonmarring_Strikeless_Draw_Latch_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.713725_0.760784_0.800000_0.000000_0.000000">
+        <color rgba="0.713726 0.760784 0.8 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.00635 0.00842816 0.0194456" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1863A21_Nonmarring_Strikeless_Draw_Latch_3.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.713725_0.760784_0.800000_0.000000_0.000000">
+        <color rgba="0.713726 0.760784 0.8 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0174625 0.0119063 0.00766139" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1863A21_Nonmarring_Strikeless_Draw_Latch.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.713725_0.760784_0.800000_0.000000_0.000000">
+        <color rgba="0.713726 0.760784 0.8 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.009271 0.00333178 0.00730415" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1863A21_Nonmarring_Strikeless_Draw_Latch_4.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.713725_0.760784_0.800000_0.000000_0.000000">
+        <color rgba="0.713726 0.760784 0.8 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0115416 0.00333178 0.00730415" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1863A21_Nonmarring_Strikeless_Draw_Latch_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.713725_0.760784_0.800000_0.000000_0.000000">
+        <color rgba="0.713726 0.760784 0.8 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.00635 0.00842816 0.0194456" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1863A21_Nonmarring_Strikeless_Draw_Latch_3.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.713725_0.760784_0.800000_0.000000_0.000000">
+        <color rgba="0.713726 0.760784 0.8 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.009271 0.00333178 0.00730415" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1863A21_Nonmarring_Strikeless_Draw_Latch_4.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.713725_0.760784_0.800000_0.000000_0.000000">
+        <color rgba="0.713726 0.760784 0.8 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.00635 0.00842816 0.0194456" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1863A21_Nonmarring_Strikeless_Draw_Latch_3.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.713725_0.760784_0.800000_0.000000_0.000000">
+        <color rgba="0.713726 0.760784 0.8 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.009271 0.00333178 0.00730415" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1863A21_Nonmarring_Strikeless_Draw_Latch_4.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.713725_0.760784_0.800000_0.000000_0.000000">
+        <color rgba="0.713726 0.760784 0.8 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.009271 0.00842816 0.0194456" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1863A21_Nonmarring_Strikeless_Draw_Latch_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.713725_0.760784_0.800000_0.000000_0.000000">
+        <color rgba="0.713726 0.760784 0.8 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0115416 0.00333178 0.00730415" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1863A21_Nonmarring_Strikeless_Draw_Latch_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.713725_0.760784_0.800000_0.000000_0.000000">
+        <color rgba="0.713726 0.760784 0.8 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0174625 0.0119063 0.00766139" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1863A21_Nonmarring_Strikeless_Draw_Latch.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.713725_0.760784_0.800000_0.000000_0.000000">
+        <color rgba="0.713726 0.760784 0.8 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.30353 0.003175 -9.72063e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_125__OD_Bearing_Retention_Plate__2__C_C_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Hex_Bore_Custom_Spacer__0_75__OD_0_187__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -5.83238e-19 -0.0158905" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Hex_Bore_Custom_Spacer__0_75__OD_0_626__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -5.83238e-19 -0.01905" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Hex_Bore_Custom_Spacer__0_75__OD_0_75__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -1.23646e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__11_875__L__13_75mm_OD_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0079375" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged__1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.028575 -1.23646e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__1_125__L__13_75mm_OD_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -1.23646e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__1_251__L__13_75mm_OD_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0460375 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__1_812__L__13_75mm_OD_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -5.99743e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_4_20__x_3_8__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -4.86032e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_4__ID_Washer__5_8__OD__0_05__WD__Stainless_Steel__Black_Oxide_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0127 0.009398 -0.00508" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__x_1__x_1_8__Tube_Plug.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 0.009398 -0.00508" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__x_1__x_1_8__Tube_Plug.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.009398 -0.00508" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__x_1__x_1_8__Tube_Plug.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0127 0.009398 -0.00508" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__x_1__x_1_8__Tube_Plug.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.68561 -1.23646e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_3_8__Rounded_Hex__26_993__L__10_25mm_OD_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.68561 -1.23646e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_3_8__Rounded_Hex__26_993__L__10_25mm_OD_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="3.66657e-18 -0.0127 -9.43355e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_3__Stealth_Wheel__60A__1_2__Hex_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="4.33681e-18 0.0127 -0.0015875" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_75_Degree_Bracket_Left.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.647059_0.647059_0.647059_0.000000_0.000000">
+        <color rgba="0.647059 0.647059 0.647059 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0214032 -0.0125095 0.0247596" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_75_Degree_Bracket_Left.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.647059_0.647059_0.647059_0.000000_0.000000">
+        <color rgba="0.647059 0.647059 0.647059 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="4.33681e-18 -0.0127 -0.0015875" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_75_Degree_Bracket_Right.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.647059_0.647059_0.647059_0.000000_0.000000">
+        <color rgba="0.647059 0.647059 0.647059 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0184157 0.0128905 0.0136103" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_75_Degree_Bracket_Right.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.647059_0.647059_0.647059_0.000000_0.000000">
+        <color rgba="0.647059 0.647059 0.647059 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0015875 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_8mm_Shaft_Spacer__1_8in_Long__REV_21_2078_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0015875 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_8mm_Shaft_Spacer__1_8in_Long__REV_21_2078_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0015875 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_8mm_Shaft_Spacer__1_8in_Long__REV_21_2078_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -2.42627e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_10_32_x_0_375__L_SHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -2.42627e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_10_32_x_0_375__L_SHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -2.42627e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_10_32_x_0_375__L_SHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -2.42627e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_10_32_x_0_375__L_SHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -2.42627e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_10_32_x_0_375__L_SHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -2.42627e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_10_32_x_0_375__L_SHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 1.47754e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_10_32_x_0_5__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 1.47754e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_10_32_x_0_5__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_10_32_x_1_5__L_SHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_10_32_x_1_5__L_SHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_10_32_x_1_5__L_SHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_10_32_x_1_5__L_SHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -2.80732e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_10_32_x_1__L_BHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_10_32_x_1__L_SHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_10_32_x_1__L_SHCS__Steel__Black_Oxide_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="1.16648e-18 -1.29012e-18 -0.009525" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Aluminum_Tube_Plug__1__x_1__x_1_8__.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.901961_0.901961_0.901961_0.000000_0.000000">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-3.88825e-19 -0.0093345 0.003175" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Aluminum_Tube_Plug__1__x_1__x_1_8__.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.901961_0.901961_0.901961_0.000000_0.000000">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0093345 2.13085e-18 0.003175" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Aluminum_Tube_Plug__1__x_1__x_1_8__.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.901961_0.901961_0.901961_0.000000_0.000000">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-3.88825e-19 -0.0093345 0.003175" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Aluminum_Tube_Plug__1__x_1__x_1_8__.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.901961_0.901961_0.901961_0.000000_0.000000">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0874765 0.6223 -0.0178127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Back_Bottom_Indexer_Tube.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.2413 0.0717447 -0.219019" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Back_Ramp.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.384314_0.384314_0.384314_0.000000_0.800000">
+        <color rgba="0.384314 0.384314 0.384314 0.2" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.240898 -0.205217 0.05715" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Back_Ramp_Mounting_Bracket_Side_Left.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0853228 -0.217917 0.0508" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Back_Ramp_Mounting_Bracket_Side_Right.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0.028575 -0.1397" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Battery_Bottom_Plate.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.2159 -0.028575 -0.1143" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Battery_Middle_Gusset.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0.0254 -0.1143" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Battery_Side_Supports.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -2.78845e-19 -0.0635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Battery_Side_Supports.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.2159 -0.03175 -0.1143" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Battery_Top_Support.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.301223 -0.167117 0.2667" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Branching_Corner_Gusset_w__Incision.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0176929 0.0277813 0.0203614" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Bumper_block.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0176929 0.0277813 0.0203614" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Bumper_block.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0176929 0.0277813 0.0203614" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Bumper_block.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0176929 0.0277813 0.0203614" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Bumper_block.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0176929 0.0277813 0.0203614" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Bumper_block.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0176929 0.0277813 0.0203614" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Bumper_block.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0176929 0.0277813 0.0203614" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Bumper_block.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0176929 0.0277813 0.0203614" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Bumper_block.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.367506 -3.93967e-17 -0.06096" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Bumper_Foam___Cover.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.351631 -0.326231 -0.112871" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Bumper_Inner_L_Bracket.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.351631 -0.326231 -0.112871" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Bumper_Inner_L_Bracket.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.00166687 0.0254 -0.40005" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Chassis_Left.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.262745_0.282353_0.301961_0.000000_0.000000">
+        <color rgba="0.262745 0.282353 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.00166687 -0.0254 -0.46355" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Chassis_Left.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.262745_0.282353_0.301961_0.000000_0.000000">
+        <color rgba="0.262745 0.282353 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.00166687 -0.0254 -0.46355" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Chassis_Left.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.262745_0.282353_0.301961_0.000000_0.000000">
+        <color rgba="0.262745 0.282353 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Chassis_Right.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.262745_0.282353_0.301961_0.000000_0.000000">
+        <color rgba="0.262745 0.282353 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.154067 0.022225 -0.51435" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Corner_Frame_Gusset_w__Incision.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.136234 -0.0150416 0.0472065" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Curved_Climb_Foundation_Plate.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.800000">
+        <color rgba="0.301961 0.301961 0.301961 0.2" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.313923 -0.0147166 0.254" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Double_T_Gusset.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.352023 0.0487834 0.2667" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Double_T_Gusset_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.317098 -0.0147166 0.254" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Double_T_Gusset.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0382808 5.20417e-18 -0.0381" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Funnel_Horizontal_Support.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0636808 1.73472e-18 -0.0381" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Funnel_Horizontal_Support.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -4.33681e-18 -0.2286" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Funnel_Vertical_Support.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-1.73472e-18 0.0127 -0.1397" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Funnel_Vertical_Support.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-1.73472e-18 0.0127 -0.2286" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Hopper_Back.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.384314_0.384314_0.384314_0.000000_0.800000">
+        <color rgba="0.384314 0.384314 0.384314 0.2" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="1.73472e-17 -2.08167e-17 -0.079375" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Hopper_Base_Around_Spindexer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.290196_0.262745_0.000000_0.800000">
+        <color rgba="0.301961 0.290196 0.262745 0.2" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0127 8.67362e-19 -0.2286" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Hopper_Side.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.384314_0.384314_0.384314_0.000000_0.800000">
+        <color rgba="0.384314 0.384314 0.384314 0.2" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.015875 0.140081 -0.127268" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Hopper_Side.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.384314_0.384314_0.384314_0.000000_0.800000">
+        <color rgba="0.384314 0.384314 0.384314 0.2" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0472228 0.0487834 0.212725" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Horizontal_Indexer_T_Gusset.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0218228 0.0487834 0.2159" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Horizontal_Indexer_T_Gusset.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0218228 0.0487834 0.2159" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Horizontal_Indexer_T_Gusset.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0218228 0.0487834 0.212725" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Horizontal_Indexer_T_Gusset.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0218228 0.0487834 0.212725" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Horizontal_Indexer_T_Gusset.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0218228 0.0487834 0.2159" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Horizontal_Indexer_T_Gusset.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0218228 0.0233834 0.2159" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Horizontal_Indexer_T_Gusset.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0218228 0.0487834 0.212725" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Horizontal_Indexer_T_Gusset.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0218228 0.0233834 0.212725" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Horizontal_Indexer_T_Gusset.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0493765 0.0508 -0.0178127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Crossbar.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0493765 0.4953 -0.0178127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Electronics_Pan_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.384314_0.384314_0.384314_0.000000_0.800000">
+        <color rgba="0.384314 0.384314 0.384314 0.2" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.362103 0.13716 -0.0178127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Electronics_Pan_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.384314_0.384314_0.384314_0.000000_0.800000">
+        <color rgba="0.384314 0.384314 0.384314 0.2" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0127 -0.102464 -0.047578" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Left_Upper_Side_Structural_Tube.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.250423 -0.167117 5.55112e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_375_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.285348 -0.167117 6.50521e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_375_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.250423 -0.167117 5.55112e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_375_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.285348 -0.167117 6.50521e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_375_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.285348 -0.167117 6.50521e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_375_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.285348 -0.167117 6.50521e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_375_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.285348 -0.167117 6.50521e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_375_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.285348 -0.167117 6.50521e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_375_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.250423 -0.167117 5.55112e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_375_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.250423 -0.167117 5.55112e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_375_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.250423 -0.167117 5.55112e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_375_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.285348 -0.167117 6.50521e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_375_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.285348 -0.167117 6.7678e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_375_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.250423 -0.167117 5.8137e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_375_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.250423 -0.167117 5.55112e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_375_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.285348 -0.167117 6.50521e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_375_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.285348 -0.167117 6.50521e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_375_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.285348 -0.167117 6.50521e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_375_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.285348 -0.167117 6.50521e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_375_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.288523 -0.192517 6.59195e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_5_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.288523 -0.192517 6.59195e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_5_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.288523 -0.192517 6.59195e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_5_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.288523 -0.192517 6.59195e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_5_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.250423 -0.192517 5.55112e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_5_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.250423 -0.192517 5.55112e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_5_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.288523 -0.192517 6.59195e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_5_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.288523 -0.192517 6.59195e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_5_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.288523 -0.192517 6.59195e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_5_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.288523 -0.192517 6.59195e-17" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Side_Wall_Spacer_1_5_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.400000_0.400000_0.400000_0.000000_0.000000">
+        <color rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.2032 -0.0899337 -0.0221686" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Triangle_Gusset_Motor.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.398362 -0.0899337 0.000702085" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Indexer_Triangle_Gusset_Small.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.288523 -0.192517 0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Inner_Corner_Bracket_2_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0345228 -0.0274166 0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Inner_Upper_Corner_Bracket_1_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.495343 0 -0.05715" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Intake_Stationary_Left.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.291889 0 -0.05715" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Intake_Stationary_Right.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Kraken_Spline_MAXPlanetary_Input_Coupler.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.701961_0.701961_0.701961_0.000000_0.000000">
+        <color rgba="0.701961 0.701961 0.701961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Kraken_Spline_MAXPlanetary_Input_Coupler.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.701961_0.701961_0.701961_0.000000_0.000000">
+        <color rgba="0.701961 0.701961 0.701961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Kraken_Spline_MAXPlanetary_Input_Coupler.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.701961_0.701961_0.701961_0.000000_0.000000">
+        <color rgba="0.701961 0.701961 0.701961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="2.32114e-34 0 1.48691e-18" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Kraken_X44_Brushless_Motor.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="2.32114e-34 0 1.48691e-18" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Kraken_X44_Brushless_Motor.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="2.32114e-34 0 1.48691e-18" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Kraken_X44_Brushless_Motor.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-7.43453e-19 0 -0.0047625" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Kraken_X44_Brushless_Motor_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="2.32114e-34 0 1.48691e-18" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Kraken_X44_Brushless_Motor.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="2.32114e-34 0 1.48691e-18" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Kraken_X44_Brushless_Motor.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Kraken_X60_Brushless_Motor.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Kraken_X60_Brushless_Motor.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Kraken_X60_Brushless_Motor.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Kraken_X60_Brushless_Motor.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Kraken_X60_Brushless_Motor.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Kraken_X60_Brushless_Motor.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0127 0.021997 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Kraken_X60_Brushless_Motor.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.01425 0.00086487 -0.013525" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Kraken_X60_PowerPole_Adapter_Board.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.01425 0.00086487 -0.013525" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Kraken_X60_PowerPole_Adapter_Board.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.01425 0.00086487 -0.013525" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Kraken_X60_PowerPole_Adapter_Board.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.01425 0.00086487 -0.013525" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Kraken_X60_PowerPole_Adapter_Board.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.313923 -0.0274166 0.0508" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Large_Indexer_Top_Gusset.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.317098 -0.0274166 0.0508" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Large_Indexer_Top_Gusset.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.313923 -0.0274166 0.0508" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Large_Indexer_Top_Gusset.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.317098 -0.0274166 0.0508" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Large_Indexer_Top_Gusset.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0755904 -0.137517 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Left_Angled_Pannel.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.384314_0.384314_0.384314_0.000000_0.800000">
+        <color rgba="0.384314 0.384314 0.384314 0.2" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.351631 0.326231 -0.112871" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Left_Small_Bumper_Inner_L_Bracket.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.519188 -0.038608 0.0768346" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Limelight_Mount_Right_Swerve.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0840619 -0.038608 0.0768346" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Limelight_Mount_Right_V2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1397 -0.0301625 -0.0381" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Long_Turret_Spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1397 -0.0301625 -0.0381" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Long_Turret_Spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1397 -0.0301625 -0.0381" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Long_Turret_Spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1397 -0.0301625 -0.0381" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Long_Turret_Spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1397 -0.0301625 -0.0381" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Long_Turret_Spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1397 -0.0301625 -0.0381" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Long_Turret_Spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1397 -0.0301625 -0.0381" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Long_Turret_Spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1397 -0.0301625 -0.0381" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Long_Turret_Spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1397 -0.0301625 -0.0381" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Long_Turret_Spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1397 -0.0301625 -0.0381" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Long_Turret_Spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1397 -0.0301625 -0.0381" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Long_Turret_Spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1397 -0.0301625 -0.0381" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Long_Turret_Spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1397 -0.0301625 -0.0381" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Long_Turret_Spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1397 -0.0301625 -0.0381" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Long_Turret_Spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0376978 -0.00201658 0.0381" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Lower_Inner_Corner_Bracket_1_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-6.93889e-18 -0.05715 -0.0254" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/MAX_90_Degree_Gearbox.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 1.81097e-19 -0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/MAXPlanetary_3_1_Slice.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 1.81097e-19 -0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/MAXPlanetary_3_1_Slice_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 1.81097e-19 -0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/MAXPlanetary_3_1_Slice_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 1.81097e-19 -0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/MAXPlanetary_3_1_Slice_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 1.81097e-19 -0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/MAXPlanetary_3_1_Slice.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.0254" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/MAXPlanetary_Input_Slice.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/MAXPlanetary_Input_Slice_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.0254" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/MAXPlanetary_Input_Slice_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="1.30104e-18 -2.56739e-16 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/MAXPlanetary_KrakenX44___Minion_Input_Kit.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 9.79717e-19 0.00635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/MAXPlanetary_Output_Slice.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0254 1.23646e-19 0.00635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/MAXPlanetary_Output_Slice.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.09525 0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1524 -0.0413385 0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_10.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1524 -0.0413385 0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_10.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.09525 0.1143" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1143 -0.09525 -0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_1_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1143 -0.09525 -0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_1_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0365786 0.0127 -0.0324937" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.117073 0.0106834 0.2159" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_24.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0112765 0.2667 -0.0559127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_25.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.901961">
+        <color rgba="0.301961 0.301961 0.301961 0.0980392" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.100177 0.2794 -0.0559127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_26.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.901961">
+        <color rgba="0.301961 0.301961 0.301961 0.0980392" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1143 -0.0413385 0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_2_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1143 -0.0413385 0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_2_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.09525 -0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_2_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.898039_0.913725_0.925490_0.000000_0.000000">
+        <color rgba="0.898039 0.913725 0.92549 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.09525 -0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_2_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.898039_0.913725_0.925490_0.000000_0.000000">
+        <color rgba="0.898039 0.913725 0.92549 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.0413385 0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_3.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.0413385 0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_3.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.0413385 -0.1524" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_3_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.0413385 -0.1524" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_3_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.04445 0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_4.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.898039_0.909804_0.921569_0.000000_0.000000">
+        <color rgba="0.898039 0.909804 0.921569 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.09525 0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_4.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.898039_0.909804_0.921569_0.000000_0.000000">
+        <color rgba="0.898039 0.909804 0.921569 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.0413385 -0.1143" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_4_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.0413385 -0.1143" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_4_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.04445 0.1143" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_5.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.898039_0.909804_0.921569_0.000000_0.000000">
+        <color rgba="0.898039 0.909804 0.921569 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.04445 0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_5.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.898039_0.909804_0.921569_0.000000_0.000000">
+        <color rgba="0.898039 0.909804 0.921569 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1524 -0.0413385 -0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_5_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1524 -0.0413385 -0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_5_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1524 -0.0365125 0.0508" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_5_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1524 -0.0238125 0.0508" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_5_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.0413385 0.1524" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_6.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.0413385 0.1524" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_6.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1143 -0.0413385 -0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_6_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1143 -0.0413385 -0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_6_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-2.42011e-15 -0.0254 0.0508" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_6_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.104839 -0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_7_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.104839 -0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_7_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0889 -0.0619125 0.0508" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_7_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.384314_0.384314_0.384314_0.000000_0.800000">
+        <color rgba="0.384314 0.384314 0.384314 0.2" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.0413385 0.1143" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_8.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.0413385 0.1143" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_8.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.298039_0.298039_0.298039_0.000000_0.000000">
+        <color rgba="0.298039 0.298039 0.298039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.0413385 -0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_8_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.898039_0.913725_0.925490_0.000000_0.000000">
+        <color rgba="0.898039 0.913725 0.92549 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 -0.0413385 -0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_8_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.898039_0.913725_0.925490_0.000000_0.000000">
+        <color rgba="0.898039 0.913725 0.92549 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.3048 -0.0111125 0.053975" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_8_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.384314_0.384314_0.384314_0.000000_0.800000">
+        <color rgba="0.384314 0.384314 0.384314 0.2" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.3048 -0.0238125 0.0508" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_9_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.317098 -0.167117 0.254" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Pocketed_Gusset.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.313923 -0.192517 0.1905" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Pocketed_Gusset.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.1778 -0.0899337 0.142931" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Rectangular_Indexer_Gusset.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.1778 -0.0867587 0.193731" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Rectangular_Indexer_Gusset.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.113283 0.0148832 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Right_Angled_Pannel.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.384314_0.384314_0.384314_0.000000_0.800000">
+        <color rgba="0.384314 0.384314 0.384314 0.2" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.351631 0.326231 -0.112871" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Right_Small_Bumper_Inner_L_Bracket.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-3.17871e-17 0.0381 0.083566" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Robot_Battery.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.901961_0.901961_0.901961_0.000000_0.000000">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1397 -0.0269969 -0.0635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Short_Turret_Spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1397 -0.0269969 -0.0635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Short_Turret_Spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1397 -0.0269969 -0.0635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Short_Turret_Spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.301223 0.0233834 0.2159" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Shortened_Indexer_T_Gusset.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.2667 0.0526947 -0.0094686" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Side_Structural_Tubes_Left.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0127 0.0526947 -0.0094686" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Side_Structural_Tubes_Right.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0254 -0.0867587 -0.0221686" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Side_Top_Indexer_Tube.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.3048 0.0653947 -0.263469" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Side_Wall.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.647059_0.647059_0.647059_0.000000_0.901961">
+        <color rgba="0.647059 0.647059 0.647059 0.0980392" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.128576 0.0653947 -0.16017" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Side_Wall_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.384314_0.384314_0.384314_0.000000_0.800000">
+        <color rgba="0.384314 0.384314 0.384314 0.2" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="1.11021e-18 0.00121412 -0.00121412" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Simpson_Strong_Tie_A23.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.749020_0.749020_0.749020_0.000000_0.000000">
+        <color rgba="0.74902 0.74902 0.74902 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="1.11021e-18 0.00121412 -0.00121412" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Simpson_Strong_Tie_A23.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.749020_0.749020_0.749020_0.000000_0.000000">
+        <color rgba="0.74902 0.74902 0.74902 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="1.11021e-18 0.00121412 -0.00121412" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Simpson_Strong_Tie_A23.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.749020_0.749020_0.749020_0.000000_0.000000">
+        <color rgba="0.74902 0.74902 0.74902 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="1.11021e-18 0.00121412 -0.00121412" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Simpson_Strong_Tie_A23.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.749020_0.749020_0.749020_0.000000_0.000000">
+        <color rgba="0.74902 0.74902 0.74902 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.301223 -0.0528166 -9.42552e-06" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Single_Hole_Corner_Bracket.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.301223 -0.0528166 -9.42552e-06" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Single_Hole_Corner_Bracket.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.301223 -0.0528166 -9.42552e-06" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Single_Hole_Corner_Bracket.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.153878 -0.0867587 0.143775" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Slanted__Side_Indexer_Tube.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.1524 0.179388 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Spindexer_Base.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.800000">
+        <color rgba="0.301961 0.301961 0.301961 0.2" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-4.16334e-17 -8.32667e-17 -0.003175" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Spindexer_Outside.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.800000">
+        <color rgba="0.301961 0.301961 0.301961 0.2" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.125577 0.2921 -0.0686127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Top_Back_Indexer_Tube.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.2921 -0.018434 -0.0221686" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Top_Front_Indexer_Tube.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0112765 0.0381 -0.0559127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Tube_1_x1_x10_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0366765 0.0127 0.185387" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Tube_1_x1_x10_5_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0112765 0.0381 -0.0305127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Tube_1_x1_x9_875_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.1143 -0.0150416 0.0474099" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Tube_2_x1_x8_5_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-5.20417e-18 0.0254 -0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Tube_2_x1_x9_5_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-5.20417e-18 -0.0254 -0.2032" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Tube_2_x1_x9_5_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-1.69928e-17 -0.0412242 0.1397" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Turret_Motor_Plate.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0254 -0.0412242 0.1397" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Turret_Motor_Plate_Spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0254 -0.0412242 0.1397" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Turret_Motor_Plate_Spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0254 -0.0412242 0.1397" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Turret_Motor_Plate_Spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0254 -0.0412242 0.1397" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Turret_Motor_Plate_Spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.254 0.0220148 -0.0221686" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Wall_Support_Tubes.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.2286 -0.00338524 -0.0221686" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Wall_Support_Tubes.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.2286 0.0220148 -0.0475686" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Wall_Support_Tubes.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -1.39968e-18 0.00396875" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/WCP_0785_0_500_flanged_thunderhex_bearing.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.756863_0.737255_0.000000_0.000000">
+        <color rgba="0.776471 0.756863 0.737255 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.45466 -0.0047625 0.0762" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/WCP_1372_001_Rev1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.00396875 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/WCP_1372_005_Rev1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="1.000000_1.000000_1.000000_0.000000_0.000000">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0254 -0.006096" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/WCP_Through_Bore_Encoder.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-9.4698e-21 -0.361156 -0.0608844" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Wood_Panel_B.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.921569_0.800000_0.654902_0.000000_0.000000">
+        <color rgba="0.921569 0.8 0.654902 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-4.7349e-21 0.361156 -0.0608829" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Wood_Panel_F.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.921569_0.800000_0.654902_0.000000_0.000000">
+        <color rgba="0.921569 0.8 0.654902 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.367506 6.77787e-05 -0.0608795" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Wood_Panel_L.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.921569_0.800000_0.654902_0.000000_0.000000">
+        <color rgba="0.921569 0.8 0.654902 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.3429 -0.233287 -0.009271" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Wood_Panel_R.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.921569_0.800000_0.654902_0.000000_0.000000">
+        <color rgba="0.921569 0.8 0.654902 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="41.741319" />
+      <origin xyz="0.13805 -7.87952e-05 0.00598909" rpy="0 0 0" />
+      <inertia ixx="1.8809438" ixy="0.001812564" ixz="0.0017960922" iyy="1.8681805" iyz="-0.0017733515" izz="3.5625269" />
+    </inertial>
+  </link>
+  <link name="intake_assembly">
+    <visual>
+      <origin xyz="0 -2.91619e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_203__ID_Custom_Spacer__0_375__OD_0_375__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -2.91619e-19 -0.009525" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_203__ID_Custom_Spacer__0_375__OD_0_375__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -2.91619e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_203__ID_Custom_Spacer__0_375__OD_0_375__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -2.91619e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_203__ID_Custom_Spacer__0_375__OD_0_375__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -2.91619e-19 -0.009525" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_203__ID_Custom_Spacer__0_375__OD_0_375__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -2.91619e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_203__ID_Custom_Spacer__0_375__OD_0_375__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -2.91619e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_203__ID_Custom_Spacer__0_375__OD_0_375__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -2.91619e-19 -0.009525" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_203__ID_Custom_Spacer__0_375__OD_0_375__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -2.91619e-19 -0.009525" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_203__ID_Custom_Spacer__0_375__OD_0_375__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -2.91619e-19 -0.009525" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_203__ID_Custom_Spacer__0_375__OD_0_375__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -2.91619e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_203__ID_Custom_Spacer__0_375__OD_0_375__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="2.68417e-19 -3.49385e-19 -0.017148" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_0_203__ID_Custom_Spacer__0_375__OD_0_675__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.269806 -3.19987e-18 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_100_links__25_chain.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.431373_0.431373_0.431373_0.000000_0.000000">
+        <color rgba="0.431373 0.431373 0.431373 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0047625 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_12t_Steel_Sprocket___25__1_2__Rounded_Hex_Bore__Double_Hub_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0.0047625 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_12t_Steel_Sprocket___25__1_2__Rounded_Hex_Bore__Double_Hub_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-4.47372e-05 0.0047625 0.000235902" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_12t_Steel_Sprocket___25__1_2__Rounded_Hex_Bore__Double_Hub_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0047625 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_12t_Steel_Sprocket___25__1_2__Rounded_Hex_Bore__Double_Hub_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="3.39635e-18 -7.70707e-19 -0.0047625" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Hex_Bore_Custom_Spacer__0_75__OD_0_187__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -4.37429e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Hex_Bore_Custom_Spacer__0_75__OD_0_25__L__1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Hex_Bore_Custom_Spacer__0_75__OD_0_375__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Hex_Bore_Round_Roller_Hub__1_1_8__OD__1_2__WD__Aluminum_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0015875 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Hex_Bore_Round_Roller_Hub__1_1_8__OD__1_2__WD__Aluminum_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0079375" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0396875 -1.23646e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__1_562__L__13_75mm_OD_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0396875 -1.23646e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__1_562__L__13_75mm_OD_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0396875 -1.23646e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__1_562__L__13_75mm_OD_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__1_562__L__13_75mm_OD_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.603235 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__23_749__L__13_75mm_OD_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.603235 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__23_749__L__13_75mm_OD_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0047625 0" rpy="0 -1.00356 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_24t_Aluminum_Sprocket___25__1_2__Hex_Bore__Double_Hub_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0127 0 -0.01778" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__x_1__x_1_8__Tube_Plug.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.022098 -2.45402e-18 -0.00508" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__x_1__x_1_8__Tube_Plug.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.0762 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_36_links__25_chain.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.431373_0.431373_0.431373_0.000000_0.000000">
+        <color rgba="0.431373 0.431373 0.431373 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.021997 -0.0015 0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_36t_Aluminum_Sprocket___25__SplineXL_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_3_8__Rounded_Hex__23_749__L__10_25mm_OD_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.136493 -0.00635 -0.191098" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Intake_Pivot_Arm.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.901961">
+        <color rgba="0.301961 0.301961 0.301961 0.0980392" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0354539 0 -0.227863" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Intake_Pivot_Arm.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.901961">
+        <color rgba="0.301961 0.301961 0.301961 0.0980392" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.161332 -0.00635 -0.185788" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Intake_Pivot_Arm.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.901961">
+        <color rgba="0.301961 0.301961 0.301961 0.0980392" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.0739923 -0.00635 -0.201921" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Intake_Pivot_Arm.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.901961">
+        <color rgba="0.301961 0.301961 0.301961 0.0980392" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.136493 0 -0.191098" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Intake_Pivot_Joint.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.498039_0.498039_0.498039_0.000000_0.000000">
+        <color rgba="0.498039 0.498039 0.498039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.228389 0.00635 -0.17145" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Intake_Pivot_Joint.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.498039_0.498039_0.498039_0.000000_0.000000">
+        <color rgba="0.498039 0.498039 0.498039 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.022225 6.50521e-18 -0.0127" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_1_3.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.196078_0.439216_0.078431_0.000000_0.000000">
+        <color rgba="0.196078 0.439216 0.0784314 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="2.3679866" />
+      <origin xyz="-0.0149611 -0.0407856 -0.0108271" rpy="0 0 0" />
+      <inertia ixx="0.018189479" ixy="2.6690942e-10" ixz="0.00048536954" iyy="0.0078829657" iyz="-2.4033216e-09" izz="0.022040595" />
+    </inertial>
+  </link>
+  <link name="indexer_roller_group">
+    <visual>
+      <origin xyz="-4.47372e-05 0.0047625 0.000235902" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_12t_Steel_Sprocket___25__1_2__Rounded_Hex_Bore__Double_Hub_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.1905 -1.23646e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__7_5__L__13_75mm_OD_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0.00635 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0.00635 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="0.3342741" />
+      <origin xyz="-1.55541e-06 -0.0180274 -0.000142585" rpy="0 0 0" />
+      <inertia ixx="0.00025012254" ixy="4.0754216e-12" ixz="-1.3661628e-12" iyy="8.9115925e-05" iyz="-2.515829e-09" izz="0.00025147812" />
+    </inertial>
+  </link>
+  <link name="indexer_roller_group_1">
+    <visual>
+      <origin xyz="-4.47372e-05 0.0047625 0.000235902" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_12t_Steel_Sprocket___25__1_2__Rounded_Hex_Bore__Double_Hub_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.00549926 -0.200025 -0.003175" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__7_875__L__13_75mm_OD_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0.00635 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0.00635 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_2__Compliant_Wheel__35A__3_4__Wide__1_2__Hex_Stretch_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.349020_0.686275_0.192157_0.000000_0.000000">
+        <color rgba="0.34902 0.686275 0.192157 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="0.3376071" />
+      <origin xyz="0.00113855 -0.0197773 -0.00079941" rpy="0 0 0" />
+      <inertia ixx="0.00028193854" ixy="4.0754216e-12" ixz="-1.3661639e-12" iyy="8.9195875e-05" iyz="-2.515829e-09" izz="0.00028329412" />
+    </inertial>
+  </link>
+  <link name="flywheel_group">
+    <visual>
+      <origin xyz="0 -0.0047625 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_12t_Steel_Sprocket___25__1_2__Rounded_Hex_Bore__Double_Hub_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Hex_Bore_Custom_Spacer__0_75__OD_1__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -5.83238e-19 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Hex_Bore_Custom_Spacer__0_75__OD_1__L_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.236362 -1.23646e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__9_306__L__13_75mm_OD_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0127 -1.51887e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_4__Stealth_Wheel__40A__1_2__Hex_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.823529_0.352941_0.254902_0.000000_0.000000">
+        <color rgba="0.823529 0.352941 0.254902 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0127 -1.51887e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_4__Stealth_Wheel__40A__1_2__Hex_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.823529_0.352941_0.254902_0.000000_0.000000">
+        <color rgba="0.823529 0.352941 0.254902 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0127 -1.51887e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_4__Stealth_Wheel__40A__1_2__Hex_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.823529_0.352941_0.254902_0.000000_0.000000">
+        <color rgba="0.823529 0.352941 0.254902 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0127 -1.51887e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_4__Stealth_Wheel__40A__1_2__Hex_Bore_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.823529_0.352941_0.254902_0.000000_0.000000">
+        <color rgba="0.823529 0.352941 0.254902 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -2.33295e-18 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Flywheel.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.709804_0.650980_0.258824_0.000000_0.000000">
+        <color rgba="0.709804 0.65098 0.258824 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -2.33295e-18 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Flywheel.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.709804_0.650980_0.258824_0.000000_0.000000">
+        <color rgba="0.709804 0.65098 0.258824 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -3.35362e-18" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_1_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="1.5371815" />
+      <origin xyz="6.01324e-10 -0.00642821 0.00893284" rpy="0 0 0" />
+      <inertia ixx="0.00096706571" ixy="4.39661e-12" ixz="-7.08836e-13" iyy="0.00058359817" iyz="-5.57327e-10" izz="0.0014585214" />
+    </inertial>
+  </link>
+  <link name="bearing_retention_group">
+    <visual>
+      <origin xyz="0 -0.0015875 -8.74857e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_125__OD_Bearing_Retention_Plate__2__C_C__1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.0015875 -8.74857e-19" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_125__OD_Bearing_Retention_Plate__2__C_C__1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.00635" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.0079375" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Rounded_Hex__13_75mm__ID_Bearing__1_125__OD__0_313__WD__Shielded__Flanged_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.776471_0.776471_0.776471_0.000000_0.000000">
+        <color rgba="0.776471 0.776471 0.776471 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.255588 -0.0141585 -0.124844" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_63.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.471488 -0.0141585 -0.124844" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_63.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+        <color rgba="0.25098 0.25098 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.001143 -0.00339682 0.214814" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/WCP_0604_002_Rev1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.020193 0 0" rpy="-0.387721 0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/WCP_0604_003_Rev1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.980392_0.713725_0.003922_0.000000_0.000000">
+        <color rgba="0.980392 0.713726 0.00392157 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.088773 -0.0358931 0.359531" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/WCP_0604_007_Rev1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="0.37645086" />
+      <origin xyz="-0.0247168 -0.00606843 0.0382982" rpy="0 0 0" />
+      <inertia ixx="0.0010547343" ixy="1.09283e-15" ixz="0" iyy="0.0012585639" iyz="-0.0001200865" izz="0.00084171962" />
+    </inertial>
+  </link>
+  <link name="intake_roller_group">
+    <visual>
+      <origin xyz="-0.0015875 0 0" rpy="-1.12408 0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Hex_Bore_Round_Roller_Hub__1_1_8__OD__1_2__WD__Aluminum_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -9.72063e-19 -0.58736" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Intake_Roller_V2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="0.2590149" />
+      <origin xyz="-0.000519064 -3.42805e-14 -0.272081" rpy="0 0 0" />
+      <inertia ixx="0.0069091262" ixy="0" ixz="1.34285e-15" iyy="0.0069083239" iyz="2.3608937e-08" izz="5.628591e-05" />
+    </inertial>
+  </link>
+  <link name="intake_roller_group_1">
+    <visual>
+      <origin xyz="-0.0015875 0 0" rpy="-2.8508 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/_1_2__Hex_Bore_Round_Roller_Hub__1_1_8__OD__1_2__WD__Aluminum_.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.215686_0.215686_0.215686_0.000000_0.000000">
+        <color rgba="0.215686 0.215686 0.215686 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -9.72063e-19 -0.58736" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Intake_Roller_V2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="0.2590149" />
+      <origin xyz="-0.000519064 -1.3907e-14 -0.272081" rpy="0 0 0" />
+      <inertia ixx="0.0069091262" ixy="0" ixz="1.34285e-15" iyy="0.0069082796" iyz="-1.6643863e-08" izz="5.633022e-05" />
+    </inertial>
+  </link>
+  <link name="spindexer_cone">
+    <visual>
+      <origin xyz="0 0 -0.009525" rpy="0 0 -1.31771" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Cone_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.301961_0.301961_0.301961_0.000000_0.000000">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="1.16076" />
+      <origin xyz="7.30979e-12 1.89059e-12 0.025934" rpy="0 0 0" />
+      <inertia ixx="0.00224162" ixy="0" ixz="-1.77197e-13" iyy="0.00224162" iyz="-4.58294e-14" izz="0.00283714" />
+    </inertial>
+  </link>
+  <link name="swerve_module_a_steer_2">
+    <visual>
+      <origin xyz="0.0939185 -0.108744 0.00839178" rpy="0 -0.874513 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_10_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.898039_0.909804_0.921569_0.000000_0.000000">
+        <color rgba="0.898039 0.909804 0.921569 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="0.369079" />
+      <origin xyz="0.00653424 -0.0277563 -0.00546232" rpy="0 0 0" />
+      <inertia ixx="0.000425539" ixy="5.28636e-05" ixz="8.24712e-05" iyy="0.000466137" iyz="-4.41916e-05" izz="0.000455252" />
+    </inertial>
+  </link>
+  <link name="swerve_module_a_steer_3">
+    <visual>
+      <origin xyz="0.0939185 -0.108744 0.00839178" rpy="0 -0.874513 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_10_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.898039_0.909804_0.921569_0.000000_0.000000">
+        <color rgba="0.898039 0.909804 0.921569 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="0.369079" />
+      <origin xyz="0.00653424 -0.0277563 -0.00546232" rpy="0 0 0" />
+      <inertia ixx="0.000425539" ixy="5.28636e-05" ixz="8.24712e-05" iyy="0.000466137" iyz="-4.41916e-05" izz="0.000455252" />
+    </inertial>
+  </link>
+  <link name="swerve_module_b_wheel">
+    <visual>
+      <origin xyz="-0.0165413 0.0821741 0.0478" rpy="-1.0104e-16 -3.75533e-17 2.42051" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_7.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.498039_0.498039_0.498039_0.000000_0.000000">
+        <color rgba="0.498039 0.498039 0.498039 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="1.11811" />
+      <origin xyz="-2.75821e-15 -5.44009e-15 -0.0201681" rpy="0 0 0" />
+      <inertia ixx="0.00108165" ixy="0" ixz="0" iyy="0.00108165" iyz="0" izz="0.00159604" />
+    </inertial>
+  </link>
+  <link name="swerve_module_b_wheel_1">
+    <visual>
+      <origin xyz="-0.0165413 0.0821741 0.0478" rpy="-1.0104e-16 -3.75533e-17 2.42051" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_7.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.498039_0.498039_0.498039_0.000000_0.000000">
+        <color rgba="0.498039 0.498039 0.498039 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="1.11811" />
+      <origin xyz="-2.75821e-15 -5.44009e-15 -0.0201681" rpy="0 0 0" />
+      <inertia ixx="0.00108165" ixy="0" ixz="0" iyy="0.00108165" iyz="0" izz="0.00159604" />
+    </inertial>
+  </link>
+  <link name="swerve_module_a_wheel">
+    <visual>
+      <origin xyz="0.093404 -0.108744 0.0129155" rpy="0 0.647994 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_9.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.898039_0.905882_0.917647_0.000000_0.000000">
+        <color rgba="0.898039 0.905882 0.917647 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="0.369079" />
+      <origin xyz="0.00514055 -0.0277563 0.00679029" rpy="0 0 0" />
+      <inertia ixx="0.000463136" ixy="4.15883e-05" ixz="-8.06543e-05" iyy="0.000466137" iyz="5.49351e-05" izz="0.000417656" />
+    </inertial>
+  </link>
+  <link name="swerve_module_a_wheel_1">
+    <visual>
+      <origin xyz="0.093404 -0.108744 0.0129155" rpy="0 0.647994 0" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_9.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.898039_0.905882_0.917647_0.000000_0.000000">
+        <color rgba="0.898039 0.905882 0.917647 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="0.369079" />
+      <origin xyz="0.00514055 -0.0277563 0.00679029" rpy="0 0 0" />
+      <inertia ixx="0.000463136" ixy="4.15883e-05" ixz="-8.06543e-05" iyy="0.000466137" iyz="5.49351e-05" izz="0.000417656" />
+    </inertial>
+  </link>
+  <link name="swerve_module_a_wheel_2">
+    <visual>
+      <origin xyz="0.000210048 -0.0838221 -0.0478" rpy="2.23623e-17 -4.58347e-17 -0.917214" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_9_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.498039_0.498039_0.498039_0.000000_0.000000">
+        <color rgba="0.498039 0.498039 0.498039 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="1.11811" />
+      <origin xyz="3.75782e-15 4.78784e-15 0.0201681" rpy="0 0 0" />
+      <inertia ixx="0.00108165" ixy="0" ixz="0" iyy="0.00108165" iyz="0" izz="0.00159604" />
+    </inertial>
+  </link>
+  <link name="swerve_module_a_wheel_3">
+    <visual>
+      <origin xyz="0.000210048 -0.0838221 -0.0478" rpy="2.23623e-17 -4.58347e-17 -0.917214" />
+      <geometry>
+        <mesh filename="package://robot_assembly/meshes/Part_9_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="0.498039_0.498039_0.498039_0.000000_0.000000">
+        <color rgba="0.498039 0.498039 0.498039 1" />
+      </material>
+    </visual>
+    <inertial>
+      <mass value="1.11811" />
+      <origin xyz="3.75782e-15 4.78784e-15 0.0201681" rpy="0 0 0" />
+      <inertia ixx="0.00108165" ixy="0" ixz="0" iyy="0.00108165" iyz="0" izz="0.00159604" />
+    </inertial>
+  </link>
+  <link name="hopper_slider" />
+  <joint name="flywheel_spinner" type="continuous">
+    <origin xyz="0 1.11022e-16 0.0015875" rpy="1.5708 5.16254e-15 -3.00571" />
+    <axis xyz="-0 -1 -0" />
+    <parent link="bearing_retention_group" />
+    <child link="flywheel_group" />
+  </joint>
+  <joint name="forward_and_backward_mk5n_b_1_" type="continuous">
+    <origin xyz="0.00958196 -0.0579437 0.0126571" rpy="-0.645371 0.0629118 -1.48749" />
+    <axis xyz="-2.70383e-19 -5.75993e-17 1" />
+    <parent link="swerve_module_a_wheel" />
+    <child link="swerve_module_b_wheel" />
+  </joint>
+  <joint name="forward_and_backward_mk5n_b_1__1" type="continuous">
+    <origin xyz="0.00958196 -0.0579438 0.0126571" rpy="4.83781e-17 0.647994 -3.16266e-17" />
+    <axis xyz="-2.70383e-19 -5.75993e-17 1" />
+    <parent link="swerve_module_a_wheel_1" />
+    <child link="swerve_module_b_wheel_1" />
+  </joint>
+  <joint name="forwards_and_backward_mk5n_a_2_" type="continuous">
+    <origin xyz="0.0121798 -0.0579437 -0.0101818" rpy="-0.864119 0.156544 1.70313" />
+    <axis xyz="-2.70383e-19 -5.75993e-17 -1" />
+    <parent link="swerve_module_a_steer_3" />
+    <child link="swerve_module_a_wheel_3" />
+  </joint>
+  <joint name="forwards_and_backward_mk5n_a_2__1" type="continuous">
+    <origin xyz="0.0121798 -0.0579437 -0.0101818" rpy="3.32495e-16 -0.874513 6.79425e-18" />
+    <axis xyz="-2.70383e-19 -5.75993e-17 -1" />
+    <parent link="swerve_module_a_steer_2" />
+    <child link="swerve_module_a_wheel_2" />
+  </joint>
+  <joint name="hood_arm_spinner" type="revolute">
+    <origin xyz="-0.00635 0.06985 0.00422144" rpy="-3.14159 3.62904e-15 -3.14159" />
+    <axis xyz="-1 0 0" />
+    <parent link="shooter_assembly" />
+    <child link="bearing_retention_group" />
+    <limit effort="1" velocity="1" lower="-0.0386549" upper="0.397677" />
+  </joint>
+  <joint name="indexer_roller" type="continuous">
+    <origin xyz="-0.130462 -1.11022e-16 0.0683737" rpy="-1.5708 1.16267e-23 -7.76899e-29" />
+    <axis xyz="0 0 -1" />
+    <parent link="chassis_frame" />
+    <child link="indexer_roller_group" />
+  </joint>
+  <joint name="indexer_roller_2" type="continuous">
+    <origin xyz="-0.0542616 -1.11022e-16 0.0747237" rpy="-1.5708 1.16568e-23 -7.81644e-29" />
+    <axis xyz="0 0 -1" />
+    <parent link="chassis_frame" />
+    <child link="indexer_roller_group_1" />
+  </joint>
+  <joint name="intake_rotate" type="revolute">
+    <origin xyz="-8.32667e-17 -1.11022e-16 -0.00635" rpy="1.5708 -1.44746e-14 3.14159" />
+    <axis xyz="0 1 0" />
+    <parent link="chassis_frame" />
+    <child link="intake_assembly" />
+    <limit effort="1" velocity="1" lower="-2.13803" upper="0" />
+  </joint>
+  <joint name="roller_1" type="continuous">
+    <origin xyz="0 1.11022e-16 0.0079375" rpy="0 1.5708 -1.5708" />
+    <axis xyz="1 0 0" />
+    <parent link="intake_assembly" />
+    <child link="intake_roller_group_1" />
+  </joint>
+  <joint name="roller_2" type="continuous">
+    <origin xyz="5.55112e-17 5.55112e-17 0.0015875" rpy="0 1.5708 -1.5708" />
+    <axis xyz="1 0 0" />
+    <parent link="intake_assembly" />
+    <child link="intake_roller_group" />
+  </joint>
+  <joint name="top_slider_left_and_right" type="prismatic">
+    <origin xyz="0.00635 -0.0378477 0.241032" rpy="1.23604e-14 1.1413e-16 -1.72213e-17" />
+    <axis xyz="2.04889e-16 1 0" />
+    <parent link="chassis_frame" />
+    <child link="hopper_slider" />
+    <limit effort="1" velocity="1" lower="-1.11022e-16" upper="0.27305" />
+  </joint>
+  <joint name="top_slider_left_and_right_1" type="revolute">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <axis xyz="-1 2.04889e-16 0" />
+    <parent link="hopper_slider" />
+    <child link="extender_side" />
+    <limit effort="1" velocity="1" lower="0" upper="0" />
+  </joint>
+  <joint name="turn_mk5n_a_2_" type="continuous">
+    <origin xyz="0.047625 0.0134937 0.053975" rpy="1.88836e-17 0.0491639 -3.94217e-17" />
+    <axis xyz="0 1 0" />
+    <parent link="chassis_frame" />
+    <child link="swerve_module_a_steer_3" />
+  </joint>
+  <joint name="turn_mk5n_a_2__1" type="continuous">
+    <origin xyz="0.047625 0.0134938 0.053975" rpy="-3.40719e-16 1.60193e-17 -1.59264e-16" />
+    <axis xyz="0 1 0" />
+    <parent link="chassis_frame" />
+    <child link="swerve_module_a_steer_2" />
+  </joint>
+  <joint name="turn_mk5n_b_1_" type="continuous">
+    <origin xyz="-0.053975 0.0134938 -0.053975" rpy="-6.29373e-17 -0.845719 7.37988e-17" />
+    <axis xyz="0 1 0" />
+    <parent link="chassis_frame" />
+    <child link="swerve_module_a_wheel" />
+  </joint>
+  <joint name="turn_mk5n_b_1__1" type="continuous">
+    <origin xyz="-0.053975 0.0134938 0.047625" rpy="5.55112e-17 -7.18244e-17 5.55112e-17" />
+    <axis xyz="0 1 0" />
+    <parent link="chassis_frame" />
+    <child link="swerve_module_a_wheel_1" />
+  </joint>
+  <joint name="turret_turn_table" type="revolute">
+    <origin xyz="0.1397 -0.00635 0.0762" rpy="-3.14159 0.0698132 4.89451e-16" />
+    <axis xyz="-0 -1 -0" />
+    <parent link="chassis_frame" />
+    <child link="shooter_assembly" />
+    <limit effort="1" velocity="1" lower="-8.88178e-16" upper="6.14356" />
+  </joint>
+  <joint name="whole_spindexer_center" type="continuous">
+    <origin xyz="0 -3.46945e-18 0.0047625" rpy="2.87372e-14 -1.26227e-14 -2.10602e-16" />
+    <axis xyz="0 0 -1" />
+    <parent link="chassis_frame" />
+    <child link="spindexer_cone" />
+  </joint>
+</robot>
