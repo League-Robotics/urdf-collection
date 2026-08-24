@@ -10,7 +10,7 @@ blocked for its own reason.
 | `turtlebot4_lite` | Same as `turtlebot4_standard`. |
 | `romi_ros1` | Wheel collision is a mesh, not a cylinder, so there is no radius to read. ROS 1 Noetic era, Classic laser plugin. |
 | `frc_varveropoulos_diff` | Three joints, none recognisable as a left/right wheel pair. Needs reading before anything else. |
-| `frc_swerve_roboeagles` | Swerve: four drive joints plus four steering joints. No single Gazebo system does this — needs per-module control. |
+| `frc_swerve_roboeagles` | Swerve: four drive joints plus four steering joints. No single Gazebo system does this — needs per-module control. The escape route exists now: `patribots` (tier 1) got exactly that treatment — per-joint controllers in the model, mixing in an external node — and is the template to copy. |
 | `frc_varveropoulos_swerve` | Swerve, same problem. |
 | `frc_uwreact_2019` | Its URDF `<mimic>` joints became `gearbox` joints, which DART refuses as a kinematic loop, so the conversion dropped them. Actuation needs `libfrc_robot_sim.so`, which does not exist for Jetty. |
 

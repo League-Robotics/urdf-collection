@@ -85,6 +85,7 @@ read the structure.
 | `romi_ros1` | Romi, ROS 1 Noetic, scanned chassis | none stated | charlie51135/robot-sim |
 | **FRC** ||||
 | `frc_swerve_roboeagles` | Team 4828 swerve, ros2_control | Apache-2.0 | RoboEagles4828/ros2-swerve-controller |
+| `patribots` | Team 4738 swerve with turret shooter, full CAD | none stated | local Onshape export |
 | `frc_varveropoulos_diff` | FRC differential drive | none stated | LeonidasVarveropoulos/robot-frc |
 | `frc_varveropoulos_swerve` | FRC swerve | none stated | LeonidasVarveropoulos/robot-frc |
 | `frc_uwreact_2019` | UW REACT 2019, primitives only | BSD-3-Clause | uwreact/uwreact_robot |
